@@ -1,5 +1,17 @@
 [
   {
+    "id": "e14b0bbfd4",
+    "date_iso": "2026-11-29T09:00:01.979107",
+    "date_pt": "29 de novembro de 2026",
+    "date_en": "November 29, 2026",
+    "title_pt": "Discover Christopher Dresser, Britain's first industrial designer",
+    "title_en": "Discover Christopher Dresser, Britain's first industrial designer",
+    "text_pt": "Christopher Dresser was not ‘one style fits all’: a pioneering modernist, a Victorian ornamentalist and the country's first industrial designer. Find out more in our profile",
+    "text_en": "Christopher Dresser was not ‘one style fits all’: a pioneering modernist, a Victorian ornamentalist and the country's first industrial designer. Find out more in our profile",
+    "img": "https://images.pexels.com/photos/212937/pexels-photo-212937.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "source": "https://www.wallpaper.com/design-interiors/christopher-dresser-guide"
+  },
+  {
     "id": "be44467219",
     "date_iso": "2026-11-28T18:00:02.182329",
     "date_pt": "28 de novembro de 2026",
@@ -706,17 +718,5 @@
     "text_en": "The interior designer draws inspiration from Mies van der Rohe, ancient Rome, and Gothic architecture for a collection of rugs and pillows",
     "img": "https://images.pexels.com/photos/37066113/pexels-photo-37066113.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     "source": "https://design-milk.com/jeremiah-brent-loloi-collection/"
-  },
-  {
-    "id": "3138d89ff9",
-    "date_iso": "2026-10-30T09:00:02.074091",
-    "date_pt": "30 de outubro de 2026",
-    "date_en": "October 30, 2026",
-    "title_pt": "Designing for the modern office: Brunner and Doshi Levien launch a flexible furniture collection",
-    "title_en": "Designing for the modern office: Brunner and Doshi Levien launch a flexible furniture collection",
-    "text_pt": "At Orgatec 2026, Brunner and Doshi Levien present the ‘Session’ collection, a series of flexible furniture elements that respond to the needs of a contemporary workspace",
-    "text_en": "At Orgatec 2026, Brunner and Doshi Levien present the ‘Session’ collection, a series of flexible furniture elements that respond to the needs of a contemporary workspace",
-    "img": "https://images.pexels.com/photos/705194/pexels-photo-705194.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "source": "https://www.wallpaper.com/design-interiors/furniture/brunner-group-doshi-levien-session-collection-office-furniture"
   }
 ]
