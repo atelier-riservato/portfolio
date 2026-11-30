@@ -1,5 +1,17 @@
 [
   {
+    "id": "d81c81b135",
+    "date_iso": "2026-11-30T18:00:03.082507",
+    "date_pt": "30 de novembro de 2026",
+    "date_en": "November 30, 2026",
+    "title_pt": "Jan Kaláb Takes Painting Beyond the Canvas in Prague",
+    "title_en": "Jan Kaláb Takes Painting Beyond the Canvas in Prague",
+    "text_pt": "The Czech artist brings abstract painting into three dimensions in his latest solo exhibition at KodlContemporary",
+    "text_en": "The Czech artist brings abstract painting into three dimensions in his latest solo exhibition at KodlContemporary",
+    "img": "https://images.pexels.com/photos/16615211/pexels-photo-16615211.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "source": "https://design-milk.com/jan-kalab-beyond-the-frame/"
+  },
+  {
     "id": "0de2dde475",
     "date_iso": "2026-11-30T09:00:01.877951",
     "date_pt": "30 de novembro de 2026",
@@ -706,17 +718,5 @@
     "text_en": "Konya Square Houses consists of 13 reinforced-concrete buildings constructed in 2005, drawing on the traditional Konya houses and neighborhood fabric that existed on the site until 1955.",
     "img": "https://images.pexels.com/photos/40675907/pexels-photo-40675907.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     "source": "https://www.archdaily.com/1187508/konya-square-houses-and-bicycle-museum-extension-yalin-architectural-design"
-  },
-  {
-    "id": "4095719000",
-    "date_iso": "2026-10-31T18:00:02.701824",
-    "date_pt": "31 de outubro de 2026",
-    "date_en": "October 31, 2026",
-    "title_pt": "Sabine Marcelis brings 15 years of light and colour to her Zurich show",
-    "title_en": "Sabine Marcelis brings 15 years of light and colour to her Zurich show",
-    "text_pt": "‘Light and Color’, the designer’s first museum exhibition, brings cast-resin cubes, Ikea donuts, and a mirrored room of giant lava lamps to Museum für Gestaltung Zürich (30 October 2026 – 4 April 2027)",
-    "text_en": "‘Light and Color’, the designer’s first museum exhibition, brings cast-resin cubes, Ikea donuts, and a mirrored room of giant lava lamps to Museum für Gestaltung Zürich (30 October 2026 – 4 April 2027)",
-    "img": "https://images.pexels.com/photos/12763150/pexels-photo-12763150.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "source": "https://www.wallpaper.com/design-interiors/design-events/sabine-marcelis-light-and-color-zurich-museum-fur-gestaltung-exhibition-review"
   }
 ]
