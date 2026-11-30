@@ -1,5 +1,17 @@
 [
   {
+    "id": "0de2dde475",
+    "date_iso": "2026-11-30T09:00:01.877951",
+    "date_pt": "30 de novembro de 2026",
+    "date_en": "November 30, 2026",
+    "title_pt": "The Best Gifts for People Who Love to Host",
+    "title_en": "The Best Gifts for People Who Love to Host",
+    "text_pt": "Thoughtful, beautifully designed finds for people who know how to bring everyone together",
+    "text_en": "Thoughtful, beautifully designed finds for people who know how to bring everyone together",
+    "img": "https://images.pexels.com/photos/12441654/pexels-photo-12441654.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "source": "https://design-milk.com/best-gifts-for-hosts/"
+  },
+  {
     "id": "39bc0e0ef2",
     "date_iso": "2026-11-29T18:00:02.878398",
     "date_pt": "29 de novembro de 2026",
@@ -706,17 +718,5 @@
     "text_en": "‘Light and Color’, the designer’s first museum exhibition, brings cast-resin cubes, Ikea donuts, and a mirrored room of giant lava lamps to Museum für Gestaltung Zürich (30 October 2026 – 4 April 2027)",
     "img": "https://images.pexels.com/photos/12763150/pexels-photo-12763150.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     "source": "https://www.wallpaper.com/design-interiors/design-events/sabine-marcelis-light-and-color-zurich-museum-fur-gestaltung-exhibition-review"
-  },
-  {
-    "id": "812b575a45",
-    "date_iso": "2026-10-31T09:00:02.583340",
-    "date_pt": "31 de outubro de 2026",
-    "date_en": "October 31, 2026",
-    "title_pt": "Sabine Marcelis’ lava lamp world is in the pink – and you can buy a piece of it",
-    "title_en": "Sabine Marcelis’ lava lamp world is in the pink – and you can buy a piece of it",
-    "text_pt": "The Dutch artist and designer collaborates with lava lamp founder Mathmos on a limited-edition bubblegum pink lava lamp and an installation at her new exhibition",
-    "text_en": "The Dutch artist and designer collaborates with lava lamp founder Mathmos on a limited-edition bubblegum pink lava lamp and an installation at her new exhibition",
-    "img": "https://images.pexels.com/photos/27604148/pexels-photo-27604148.png?auto=compress&cs=tinysrgb&h=650&w=940",
-    "source": "https://www.wallpaper.com/design-interiors/lighting/sabine-marcelis-bubblegum-pink-lava-lamp-for-mathmos"
   }
 ]
