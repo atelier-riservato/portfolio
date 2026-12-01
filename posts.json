@@ -1,5 +1,17 @@
 [
   {
+    "id": "b03be6dba2",
+    "date_iso": "2026-12-01T18:00:03.269177",
+    "date_pt": "1 de dezembro de 2026",
+    "date_en": "December 1, 2026",
+    "title_pt": "Casa Papaia Restaurant / Ana Sawaia Arquitetura",
+    "title_en": "Casa Papaia Restaurant / Ana Sawaia Arquitetura",
+    "text_pt": "Located on Pra&ccedil;a Vilaboim, in the Higien&oacute;polis neighborhood of S&atilde;o Paulo, Sushi Papaia has been operating in the area for 30 years and needed to expand its facilities to accommodate events, gatherings, and celebrations.",
+    "text_en": "Located on Pra&ccedil;a Vilaboim, in the Higien&oacute;polis neighborhood of S&atilde;o Paulo, Sushi Papaia has been operating in the area for 30 years and needed to expand its facilities to accommodate events, gatherings, and celebrations.",
+    "img": "https://images.pexels.com/photos/31735042/pexels-photo-31735042.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "source": "https://www.archdaily.com/1189447/casa-papaia-restaurant-ana-sawaia-arquitetura"
+  },
+  {
     "id": "1eb9fc2760",
     "date_iso": "2026-12-01T09:00:02.078078",
     "date_pt": "1 de dezembro de 2026",
@@ -706,17 +718,5 @@
     "text_en": "emechaves studio The post Núñez de Balboa appeared first on Leibal .",
     "img": "https://images.pexels.com/photos/33257665/pexels-photo-33257665.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     "source": "https://leibal.com/interiors/nunez-de-balboa/"
-  },
-  {
-    "id": "eb5b98f056",
-    "date_iso": "2026-11-01T18:00:02.682531",
-    "date_pt": "1 de novembro de 2026",
-    "date_en": "November 1, 2026",
-    "title_pt": "Friday Five with Bram Vanderbeke: Finding Inspiration in Ancient Ruins and Architecture",
-    "title_en": "Friday Five with Bram Vanderbeke: Finding Inspiration in Ancient Ruins and Architecture",
-    "text_pt": "The Belgian artist and designer shares what inspired the Anthology Side Table/Stool, created in collaboration with jeweler Lore Van Keer",
-    "text_en": "The Belgian artist and designer shares what inspired the Anthology Side Table/Stool, created in collaboration with jeweler Lore Van Keer",
-    "img": "https://images.pexels.com/photos/40675907/pexels-photo-40675907.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "source": "https://design-milk.com/friday-five-bram-vanderbeke-anthology-side-table/"
   }
 ]
