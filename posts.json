@@ -1,5 +1,17 @@
 [
   {
+    "id": "21b0ac293a",
+    "date_iso": "2026-12-02T18:00:03.480327",
+    "date_pt": "2 de dezembro de 2026",
+    "date_en": "December 2, 2026",
+    "title_pt": "Bellwoods Residence",
+    "title_en": "Bellwoods Residence",
+    "text_pt": "StudioAC The post Bellwoods Residence appeared first on Leibal .",
+    "text_en": "StudioAC The post Bellwoods Residence appeared first on Leibal .",
+    "img": "https://images.pexels.com/photos/36631701/pexels-photo-36631701.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "source": "https://leibal.com/interiors/bellwoods-residence/"
+  },
+  {
     "id": "350fc52b63",
     "date_iso": "2026-12-02T09:00:01.826916",
     "date_pt": "2 de dezembro de 2026",
@@ -706,17 +718,5 @@
     "text_en": "In 'Spilt Milk' at London’s SQFT: Space Gallery, Ellis King examines what happens in a woman's quiet moments",
     "img": "https://images.pexels.com/photos/31737859/pexels-photo-31737859.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     "source": "https://www.wallpaper.com/art/exhibitions-shows/ellis-king-spilt-milk-london"
-  },
-  {
-    "id": "fbd6f63685",
-    "date_iso": "2026-11-02T18:00:03.389260",
-    "date_pt": "2 de novembro de 2026",
-    "date_en": "November 2, 2026",
-    "title_pt": "Dear Guest Cafe Brings Art Deco Whimsy to Silver Lake",
-    "title_en": "Dear Guest Cafe Brings Art Deco Whimsy to Silver Lake",
-    "text_pt": "Studio Jialun Xiong blends Art Deco elegance, playful geometry, and dreamlike details in a Los Angeles cafe inspired by European hotels and Japanese hospitality",
-    "text_en": "Studio Jialun Xiong blends Art Deco elegance, playful geometry, and dreamlike details in a Los Angeles cafe inspired by European hotels and Japanese hospitality",
-    "img": "https://images.pexels.com/photos/3385354/pexels-photo-3385354.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "source": "https://design-milk.com/dear-guest-cafe-studio-jialun-xiong/"
   }
 ]
