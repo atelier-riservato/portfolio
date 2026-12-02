@@ -1,5 +1,17 @@
 [
   {
+    "id": "350fc52b63",
+    "date_iso": "2026-12-02T09:00:01.826916",
+    "date_pt": "2 de dezembro de 2026",
+    "date_en": "December 2, 2026",
+    "title_pt": "‘Sprayground Pulse’ Imagines a World Beyond Time at Design Miami",
+    "title_en": "‘Sprayground Pulse’ Imagines a World Beyond Time at Design Miami",
+    "text_pt": "Artist David BenDavid brings an imagined civilization to life through monumental architecture and creative exchange",
+    "text_en": "Artist David BenDavid brings an imagined civilization to life through monumental architecture and creative exchange",
+    "img": "https://images.pexels.com/photos/41394109/pexels-photo-41394109.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "source": "https://design-milk.com/sprayground-pulse-design-miami/"
+  },
+  {
     "id": "b03be6dba2",
     "date_iso": "2026-12-01T18:00:03.269177",
     "date_pt": "1 de dezembro de 2026",
@@ -706,17 +718,5 @@
     "text_en": "Studio Jialun Xiong blends Art Deco elegance, playful geometry, and dreamlike details in a Los Angeles cafe inspired by European hotels and Japanese hospitality",
     "img": "https://images.pexels.com/photos/3385354/pexels-photo-3385354.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     "source": "https://design-milk.com/dear-guest-cafe-studio-jialun-xiong/"
-  },
-  {
-    "id": "8d50840608",
-    "date_iso": "2026-11-02T09:00:01.901586",
-    "date_pt": "2 de novembro de 2026",
-    "date_en": "November 2, 2026",
-    "title_pt": "Núñez de Balboa",
-    "title_en": "Núñez de Balboa",
-    "text_pt": "emechaves studio The post Núñez de Balboa appeared first on Leibal .",
-    "text_en": "emechaves studio The post Núñez de Balboa appeared first on Leibal .",
-    "img": "https://images.pexels.com/photos/33257665/pexels-photo-33257665.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "source": "https://leibal.com/interiors/nunez-de-balboa/"
   }
 ]
