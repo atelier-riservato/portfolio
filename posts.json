@@ -1,5 +1,17 @@
 [
   {
+    "id": "6ab5cd38e8",
+    "date_iso": "2026-12-03T09:00:01.772759",
+    "date_pt": "3 de dezembro de 2026",
+    "date_en": "December 3, 2026",
+    "title_pt": "Our Favorite Finds Inspired by Pantone’s Aqua Splash",
+    "title_en": "Our Favorite Finds Inspired by Pantone’s Aqua Splash",
+    "text_pt": "These design finds offer plenty of ways to incorporate Pantone’s 2027 Color of the Year",
+    "text_en": "These design finds offer plenty of ways to incorporate Pantone’s 2027 Color of the Year",
+    "img": "https://images.pexels.com/photos/31735042/pexels-photo-31735042.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "source": "https://design-milk.com/aqua-splash-products/"
+  },
+  {
     "id": "21b0ac293a",
     "date_iso": "2026-12-02T18:00:03.480327",
     "date_pt": "2 de dezembro de 2026",
@@ -706,17 +718,5 @@
     "text_en": "A return to California, two beloved Aussiedoodles, and an eye for everyday details shape the designer’s new Coming Home carpet collection",
     "img": "https://images.pexels.com/photos/37857082/pexels-photo-37857082.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     "source": "https://design-milk.com/christina-bowlby-bentley-mills/"
-  },
-  {
-    "id": "90b465cf94",
-    "date_iso": "2026-11-03T09:00:02.183384",
-    "date_pt": "3 de novembro de 2026",
-    "date_en": "November 3, 2026",
-    "title_pt": "Discover Ellis King, the artist making sense of women's experiences",
-    "title_en": "Discover Ellis King, the artist making sense of women's experiences",
-    "text_pt": "In 'Spilt Milk' at London’s SQFT: Space Gallery, Ellis King examines what happens in a woman's quiet moments",
-    "text_en": "In 'Spilt Milk' at London’s SQFT: Space Gallery, Ellis King examines what happens in a woman's quiet moments",
-    "img": "https://images.pexels.com/photos/31737859/pexels-photo-31737859.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "source": "https://www.wallpaper.com/art/exhibitions-shows/ellis-king-spilt-milk-london"
   }
 ]
