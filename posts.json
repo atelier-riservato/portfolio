@@ -1,5 +1,17 @@
 [
   {
+    "id": "d2dcd25be2",
+    "date_iso": "2026-12-03T18:00:03.175105",
+    "date_pt": "3 de dezembro de 2026",
+    "date_en": "December 3, 2026",
+    "title_pt": "Discover this wood-clad listening bar in Italy that ‘translates sound into architecture’",
+    "title_en": "Discover this wood-clad listening bar in Italy that ‘translates sound into architecture’",
+    "text_pt": "Monza’s Themon listening bar by Twofld Architects is defined by vibrant, Konstantin Grcic-designed wood cladding that echoes the energy of music",
+    "text_en": "Monza’s Themon listening bar by Twofld Architects is defined by vibrant, Konstantin Grcic-designed wood cladding that echoes the energy of music",
+    "img": "https://images.pexels.com/photos/5563473/pexels-photo-5563473.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "source": "https://www.wallpaper.com/travel/bars/themon-listening-bar-monza-italy"
+  },
+  {
     "id": "6ab5cd38e8",
     "date_iso": "2026-12-03T09:00:01.772759",
     "date_pt": "3 de dezembro de 2026",
@@ -706,17 +718,5 @@
     "text_en": "Gashouder, a former ‘temple to techno’, matures into a dynamic city concert hall, retaining its 19th-century architecture and experimental character with an immersive interior by Inside Outside",
     "img": "https://images.pexels.com/photos/40675907/pexels-photo-40675907.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     "source": "https://www.wallpaper.com/architecture/public-buildings/gashouder-inside-outside-amsterdam-netherlands"
-  },
-  {
-    "id": "99f0951d1a",
-    "date_iso": "2026-11-03T18:00:02.964589",
-    "date_pt": "3 de novembro de 2026",
-    "date_en": "November 3, 2026",
-    "title_pt": "Christina Bowlby Finds Inspiration Close to Home for Bentley Mills",
-    "title_en": "Christina Bowlby Finds Inspiration Close to Home for Bentley Mills",
-    "text_pt": "A return to California, two beloved Aussiedoodles, and an eye for everyday details shape the designer’s new Coming Home carpet collection",
-    "text_en": "A return to California, two beloved Aussiedoodles, and an eye for everyday details shape the designer’s new Coming Home carpet collection",
-    "img": "https://images.pexels.com/photos/37857082/pexels-photo-37857082.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "source": "https://design-milk.com/christina-bowlby-bentley-mills/"
   }
 ]
