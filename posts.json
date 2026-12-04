@@ -1,5 +1,17 @@
 [
   {
+    "id": "7d7d5387da",
+    "date_iso": "2026-12-04T09:00:02.525297",
+    "date_pt": "4 de dezembro de 2026",
+    "date_en": "December 4, 2026",
+    "title_pt": "The Best Gifts for Pet Lovers and Their Four-Legged Friends",
+    "title_en": "The Best Gifts for Pet Lovers and Their Four-Legged Friends",
+    "text_pt": "Clever accessories, beautifully designed essentials, and playful finds for pets and the people who love them",
+    "text_en": "Clever accessories, beautifully designed essentials, and playful finds for pets and the people who love them",
+    "img": "https://images.pexels.com/photos/5511295/pexels-photo-5511295.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "source": "https://design-milk.com/best-gifts-for-pet-lovers/"
+  },
+  {
     "id": "d2dcd25be2",
     "date_iso": "2026-12-03T18:00:03.175105",
     "date_pt": "3 de dezembro de 2026",
@@ -706,17 +718,5 @@
     "text_en": "From earthy browns and rich greens to soft blues and grounded pinks, explore the 2027 Colors of the Year from leading paint brands",
     "img": "https://images.pexels.com/photos/921290/pexels-photo-921290.png?auto=compress&cs=tinysrgb&h=650&w=940",
     "source": "https://design-milk.com/2027-colors-of-the-year/"
-  },
-  {
-    "id": "5bf5f4fb0b",
-    "date_iso": "2026-11-04T09:00:02.197864",
-    "date_pt": "4 de novembro de 2026",
-    "date_en": "November 4, 2026",
-    "title_pt": "Winter nights just got interesting – step inside Amsterdam’s Gashouder and join the party",
-    "title_en": "Winter nights just got interesting – step inside Amsterdam’s Gashouder and join the party",
-    "text_pt": "Gashouder, a former ‘temple to techno’, matures into a dynamic city concert hall, retaining its 19th-century architecture and experimental character with an immersive interior by Inside Outside",
-    "text_en": "Gashouder, a former ‘temple to techno’, matures into a dynamic city concert hall, retaining its 19th-century architecture and experimental character with an immersive interior by Inside Outside",
-    "img": "https://images.pexels.com/photos/40675907/pexels-photo-40675907.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "source": "https://www.wallpaper.com/architecture/public-buildings/gashouder-inside-outside-amsterdam-netherlands"
   }
 ]
