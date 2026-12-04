@@ -1,5 +1,17 @@
 [
   {
+    "id": "aa9e26fe10",
+    "date_iso": "2026-12-04T18:00:03.570209",
+    "date_pt": "4 de dezembro de 2026",
+    "date_en": "December 4, 2026",
+    "title_pt": "Friday Five with Brad Ford: A Lifelong Appreciation for Craft",
+    "title_en": "Friday Five with Brad Ford: A Lifelong Appreciation for Craft",
+    "text_pt": "The Field + Supply founder discusses the makers, materials, and traditions that inform his approach to design and his annual Holiday Mrkt",
+    "text_en": "The Field + Supply founder discusses the makers, materials, and traditions that inform his approach to design and his annual Holiday Mrkt",
+    "img": "https://images.pexels.com/photos/39142251/pexels-photo-39142251.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "source": "https://design-milk.com/friday-five-brad-ford-field-supply/"
+  },
+  {
     "id": "7d7d5387da",
     "date_iso": "2026-12-04T09:00:02.525297",
     "date_pt": "4 de dezembro de 2026",
@@ -706,17 +718,5 @@
     "text_en": "The Futur Antérieur brings Vianney Halter's signature porthole design to a new limited-edition watch, pairing two automatic movements with an unexpectedly slim case",
     "img": "https://images.pexels.com/photos/40068322/pexels-photo-40068322.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     "source": "https://design-milk.com/louis-erard-vianney-halter-futur-anterieur/"
-  },
-  {
-    "id": "ee58de8f1d",
-    "date_iso": "2026-11-04T18:00:03.965892",
-    "date_pt": "4 de novembro de 2026",
-    "date_en": "November 4, 2026",
-    "title_pt": "2027 Colors of the Year: The Shades Defining Design",
-    "title_en": "2027 Colors of the Year: The Shades Defining Design",
-    "text_pt": "From earthy browns and rich greens to soft blues and grounded pinks, explore the 2027 Colors of the Year from leading paint brands",
-    "text_en": "From earthy browns and rich greens to soft blues and grounded pinks, explore the 2027 Colors of the Year from leading paint brands",
-    "img": "https://images.pexels.com/photos/921290/pexels-photo-921290.png?auto=compress&cs=tinysrgb&h=650&w=940",
-    "source": "https://design-milk.com/2027-colors-of-the-year/"
   }
 ]
