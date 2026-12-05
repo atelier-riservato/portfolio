@@ -1,5 +1,17 @@
 [
   {
+    "id": "ffb36098a5",
+    "date_iso": "2026-12-05T09:00:02.335847",
+    "date_pt": "5 de dezembro de 2026",
+    "date_en": "December 5, 2026",
+    "title_pt": "Meet Leon Kluge, an immersive storyteller and creator of South African landscapes",
+    "title_en": "Meet Leon Kluge, an immersive storyteller and creator of South African landscapes",
+    "text_pt": "From award-winning Chelsea Flower Show installations to expansive hotel gardens, South African landscape designer Leon Kluge brings the drama, diversity and extraordinary plant life of his native landscape to projects around the world",
+    "text_en": "From award-winning Chelsea Flower Show installations to expansive hotel gardens, South African landscape designer Leon Kluge brings the drama, diversity and extraordinary plant life of his native landscape to projects around the world",
+    "img": "https://images.pexels.com/photos/31735042/pexels-photo-31735042.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "source": "https://www.wallpaper.com/architecture/leon-kluge-profile-guide"
+  },
+  {
     "id": "aa9e26fe10",
     "date_iso": "2026-12-04T18:00:03.570209",
     "date_pt": "4 de dezembro de 2026",
@@ -706,17 +718,5 @@
     "text_en": "Casa de Loro is a studio house located on the outskirts of the city of Mérida, immersed in the Yucatecan jungle, just steps away from an old henequen hacienda.",
     "img": "https://images.pexels.com/photos/40664722/pexels-photo-40664722.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     "source": "https://www.archdaily.com/1188093/casa-del-loro-workshop-diseno-y-construccion"
-  },
-  {
-    "id": "9b93be2bda",
-    "date_iso": "2026-11-05T09:00:02.106428",
-    "date_pt": "5 de novembro de 2026",
-    "date_en": "November 5, 2026",
-    "title_pt": "Two Movements, One Striking Watch From Louis Erard × Vianney Halter",
-    "title_en": "Two Movements, One Striking Watch From Louis Erard × Vianney Halter",
-    "text_pt": "The Futur Antérieur brings Vianney Halter's signature porthole design to a new limited-edition watch, pairing two automatic movements with an unexpectedly slim case",
-    "text_en": "The Futur Antérieur brings Vianney Halter's signature porthole design to a new limited-edition watch, pairing two automatic movements with an unexpectedly slim case",
-    "img": "https://images.pexels.com/photos/40068322/pexels-photo-40068322.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "source": "https://design-milk.com/louis-erard-vianney-halter-futur-anterieur/"
   }
 ]
