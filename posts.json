@@ -1,5 +1,17 @@
 [
   {
+    "id": "08a6bbd800",
+    "date_iso": "2026-12-05T18:00:01.670464",
+    "date_pt": "5 de dezembro de 2026",
+    "date_en": "December 5, 2026",
+    "title_pt": "A Honey-Colored Pilates Studio Turns Up the Design Heat",
+    "title_en": "A Honey-Colored Pilates Studio Turns Up the Design Heat",
+    "text_pt": "At Toronto’s Jaybird Midtown, Futurestudio creates a sensory retreat through curving walls, natural materials, and atmospheric lighting",
+    "text_en": "At Toronto’s Jaybird Midtown, Futurestudio creates a sensory retreat through curving walls, natural materials, and atmospheric lighting",
+    "img": "https://images.pexels.com/photos/7518747/pexels-photo-7518747.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "source": "https://design-milk.com/jaybird-midtown-pilates-studio/"
+  },
+  {
     "id": "ffb36098a5",
     "date_iso": "2026-12-05T09:00:02.335847",
     "date_pt": "5 de dezembro de 2026",
@@ -706,17 +718,5 @@
     "text_en": "The New Mexico Literacy Institute (NMLI), a 31,000-square-foot educational center designed by Multistudio in collaboration with Albuquerque-based Design Plus Architects , is scheduled to open in December 2026.",
     "img": "https://images.pexels.com/photos/40211701/pexels-photo-40211701.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     "source": "https://www.archdaily.com/1188126/new-mexico-literacy-institute-by-multistudio-and-design-plus-architects-set-to-open-in-december"
-  },
-  {
-    "id": "9cb6e67862",
-    "date_iso": "2026-11-05T18:00:04.079628",
-    "date_pt": "5 de novembro de 2026",
-    "date_en": "November 5, 2026",
-    "title_pt": "Casa del Loro / Workshop, Diseño y Construcción",
-    "title_en": "Casa del Loro / Workshop, Diseño y Construcción",
-    "text_pt": "Casa de Loro is a studio house located on the outskirts of the city of Mérida, immersed in the Yucatecan jungle, just steps away from an old henequen hacienda.",
-    "text_en": "Casa de Loro is a studio house located on the outskirts of the city of Mérida, immersed in the Yucatecan jungle, just steps away from an old henequen hacienda.",
-    "img": "https://images.pexels.com/photos/40664722/pexels-photo-40664722.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "source": "https://www.archdaily.com/1188093/casa-del-loro-workshop-diseno-y-construccion"
   }
 ]
