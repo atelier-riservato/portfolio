@@ -1,5 +1,17 @@
 [
   {
+    "id": "15dce12a42",
+    "date_iso": "2026-12-06T18:00:02.573016",
+    "date_pt": "6 de dezembro de 2026",
+    "date_en": "December 6, 2026",
+    "title_pt": "9 Themed Hotel Suites That Bring Pop Culture to Life",
+    "title_en": "9 Themed Hotel Suites That Bring Pop Culture to Life",
+    "text_pt": "These hotel interiors translate familiar movies, television shows, and stage productions into immersive overnight experiences",
+    "text_en": "These hotel interiors translate familiar movies, television shows, and stage productions into immersive overnight experiences",
+    "img": "https://images.pexels.com/photos/14613821/pexels-photo-14613821.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "source": "https://design-milk.com/themed-hotel-rooms-film-tv-broadway/"
+  },
+  {
     "id": "0794dc3d79",
     "date_iso": "2026-12-06T09:00:01.780471",
     "date_pt": "6 de dezembro de 2026",
@@ -706,17 +718,5 @@
     "text_en": "Located at Haras Amparo Medeiros, in the rural area of Princesa Isabel in the Paraíba hinterland (sertão), Casa Amparo was designed based on an analysis of the local natural conditions and landscape.",
     "img": "https://images.pexels.com/photos/5825574/pexels-photo-5825574.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     "source": "https://www.archdaily.com/1188218/sertao-block-and-amparo-house-asa-arquitetos"
-  },
-  {
-    "id": "0dfe59fe1c",
-    "date_iso": "2026-11-06T18:00:03.473744",
-    "date_pt": "6 de novembro de 2026",
-    "date_en": "November 6, 2026",
-    "title_pt": "Friday Five With Jiun Ho: A World of Design Inspiration",
-    "title_en": "Friday Five With Jiun Ho: A World of Design Inspiration",
-    "text_pt": "The Malaysian-born, San Francisco-based designer shares how travel, traditional craft, and natural forms inspire his latest collection",
-    "text_en": "The Malaysian-born, San Francisco-based designer shares how travel, traditional craft, and natural forms inspire his latest collection",
-    "img": "https://images.pexels.com/photos/705194/pexels-photo-705194.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "source": "https://design-milk.com/friday-five-jiun-ho-unbound/"
   }
 ]
