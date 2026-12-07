@@ -1,5 +1,17 @@
 [
   {
+    "id": "b2ab521cb3",
+    "date_iso": "2026-12-07T09:00:02.012817",
+    "date_pt": "7 de dezembro de 2026",
+    "date_en": "December 7, 2026",
+    "title_pt": "Kenya Hara and the quiet impact of design",
+    "title_en": "Kenya Hara and the quiet impact of design",
+    "text_pt": "Kenya Hara left his unmistakable mark on Muji and beyond. From his signature philosophy of ‘ku’, or emptiness, to architecture for dogs, here’s everything you need to know about the Japanese designer",
+    "text_en": "Kenya Hara left his unmistakable mark on Muji and beyond. From his signature philosophy of ‘ku’, or emptiness, to architecture for dogs, here’s everything you need to know about the Japanese designer",
+    "img": "https://images.pexels.com/photos/27745114/pexels-photo-27745114.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "source": "https://www.wallpaper.com/design-interiors/who-is-kenya-hara"
+  },
+  {
     "id": "15dce12a42",
     "date_iso": "2026-12-06T18:00:02.573016",
     "date_pt": "6 de dezembro de 2026",
@@ -706,17 +718,5 @@
     "text_en": "These contemporary mirrors challenge conventional design through unexpected materials, sculptural forms, and inventive approaches to reflection",
     "img": "https://images.pexels.com/photos/13083032/pexels-photo-13083032.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     "source": "https://design-milk.com/sculptural-mirrors/"
-  },
-  {
-    "id": "21e511f661",
-    "date_iso": "2026-11-07T09:00:02.090360",
-    "date_pt": "7 de novembro de 2026",
-    "date_en": "November 7, 2026",
-    "title_pt": "Sertão Block and Amparo House / Asa Arquitetos",
-    "title_en": "Sertão Block and Amparo House / Asa Arquitetos",
-    "text_pt": "Located at Haras Amparo Medeiros, in the rural area of Princesa Isabel in the Paraíba hinterland (sertão), Casa Amparo was designed based on an analysis of the local natural conditions and landscape.",
-    "text_en": "Located at Haras Amparo Medeiros, in the rural area of Princesa Isabel in the Paraíba hinterland (sertão), Casa Amparo was designed based on an analysis of the local natural conditions and landscape.",
-    "img": "https://images.pexels.com/photos/5825574/pexels-photo-5825574.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "source": "https://www.archdaily.com/1188218/sertao-block-and-amparo-house-asa-arquitetos"
   }
 ]
