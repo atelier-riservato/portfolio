@@ -1,5 +1,17 @@
 [
   {
+    "id": "b9f4fd071f",
+    "date_iso": "2026-12-08T18:00:03.772561",
+    "date_pt": "8 de dezembro de 2026",
+    "date_en": "December 8, 2026",
+    "title_pt": "Bocci’s 14 Mirror Lights Blur the Line Between Glass and Mirror",
+    "title_en": "Bocci’s 14 Mirror Lights Blur the Line Between Glass and Mirror",
+    "text_pt": "A hand-applied mirrored finish gives Bocci’s 14 lighting series an ever-changing appearance, depending on the interplay between its internal light source and surrounding environment",
+    "text_en": "A hand-applied mirrored finish gives Bocci’s 14 lighting series an ever-changing appearance, depending on the interplay between its internal light source and surrounding environment",
+    "img": "https://images.pexels.com/photos/37066113/pexels-photo-37066113.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "source": "https://design-milk.com/bocci-14-mirror-lighting/"
+  },
+  {
     "id": "b240d56fe1",
     "date_iso": "2026-12-08T09:00:01.890362",
     "date_pt": "8 de dezembro de 2026",
@@ -706,17 +718,5 @@
     "text_en": "For its 25th anniversary, Houston Center for Contemporary Craft partnered with Steinbeisser for an experimental dinner where artist-made tableware challenged the conventions of dining",
     "img": "https://images.pexels.com/photos/323772/pexels-photo-323772.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     "source": "https://design-milk.com/steinbeisser-houston-center-contemporary-craft/"
-  },
-  {
-    "id": "c388a73e89",
-    "date_iso": "2026-11-08T18:00:02.174579",
-    "date_pt": "8 de novembro de 2026",
-    "date_en": "November 8, 2026",
-    "title_pt": "How Angelo Lelii brought technical precision and whim to Italian lighting design",
-    "title_en": "How Angelo Lelii brought technical precision and whim to Italian lighting design",
-    "text_pt": "Italian lighting designer and entrepreneur Angelo Lelii was the founder of renowned lighting company Arredoluce, and the mind behind some of the past century's most imaginative creations",
-    "text_en": "Italian lighting designer and entrepreneur Angelo Lelii was the founder of renowned lighting company Arredoluce, and the mind behind some of the past century's most imaginative creations",
-    "img": "https://images.pexels.com/photos/35786966/pexels-photo-35786966.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "source": "https://www.wallpaper.com/design-interiors/lighting/angelo-lelii-guide-arredoluce-lighting-design"
   }
 ]
