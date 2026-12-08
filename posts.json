@@ -1,5 +1,17 @@
 [
   {
+    "id": "b240d56fe1",
+    "date_iso": "2026-12-08T09:00:01.890362",
+    "date_pt": "8 de dezembro de 2026",
+    "date_en": "December 8, 2026",
+    "title_pt": "Herzog & de Meuron Transforms a Historic Sanatorium into Grand Hotel Sonnenhof",
+    "title_en": "Herzog & de Meuron Transforms a Historic Sanatorium into Grand Hotel Sonnenhof",
+    "text_pt": "Herzog &amp; de Meuron , Festen, and Chaletbau Matti have collaborated on the design and development of the Grand Hotel Sonnenhof, a new hotel located on a hillside overlooking Gstaad, Switzerland , and scheduled to open in December 2027.",
+    "text_en": "Herzog &amp; de Meuron , Festen, and Chaletbau Matti have collaborated on the design and development of the Grand Hotel Sonnenhof, a new hotel located on a hillside overlooking Gstaad, Switzerland , and scheduled to open in December 2027.",
+    "img": "https://images.pexels.com/photos/16615211/pexels-photo-16615211.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "source": "https://www.archdaily.com/1189938/herzog-and-de-meuron-transforms-a-historic-sanatorium-into-grand-hotel-sonnenhof"
+  },
+  {
     "id": "645497cd1c",
     "date_iso": "2026-12-07T18:00:03.782556",
     "date_pt": "7 de dezembro de 2026",
@@ -706,17 +718,5 @@
     "text_en": "Italian lighting designer and entrepreneur Angelo Lelii was the founder of renowned lighting company Arredoluce, and the mind behind some of the past century's most imaginative creations",
     "img": "https://images.pexels.com/photos/35786966/pexels-photo-35786966.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     "source": "https://www.wallpaper.com/design-interiors/lighting/angelo-lelii-guide-arredoluce-lighting-design"
-  },
-  {
-    "id": "1622c8ec63",
-    "date_iso": "2026-11-08T09:00:01.770299",
-    "date_pt": "8 de novembro de 2026",
-    "date_en": "November 8, 2026",
-    "title_pt": "The Best Gifts for Minimalists Who Appreciate Good Design",
-    "title_en": "The Best Gifts for Minimalists Who Appreciate Good Design",
-    "text_pt": "From beautifully considered everyday essentials to objects that make a quiet statement, these gifts prove that less can offer so much more",
-    "text_en": "From beautifully considered everyday essentials to objects that make a quiet statement, these gifts prove that less can offer so much more",
-    "img": "https://images.pexels.com/photos/14779072/pexels-photo-14779072.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "source": "https://design-milk.com/best-gifts-for-minimalists/"
   }
 ]
