@@ -1,5 +1,17 @@
 [
   {
+    "id": "c4bdfc101d",
+    "date_iso": "2026-12-09T18:00:03.165098",
+    "date_pt": "9 de dezembro de 2026",
+    "date_en": "December 9, 2026",
+    "title_pt": "Casa Black / Garton Group Architecture",
+    "title_en": "Casa Black / Garton Group Architecture",
+    "text_pt": "Located in Playa Grande on Costa Rica's Pacific coast, Casa Black is a private residence shaped by the atmosphere of the tropical dry forest.",
+    "text_en": "Located in Playa Grande on Costa Rica's Pacific coast, Casa Black is a private residence shaped by the atmosphere of the tropical dry forest.",
+    "img": "https://images.pexels.com/photos/27604148/pexels-photo-27604148.png?auto=compress&cs=tinysrgb&h=650&w=940",
+    "source": "https://www.archdaily.com/1189849/casa-black-garton-group-architecture"
+  },
+  {
     "id": "1dd3c2c136",
     "date_iso": "2026-12-09T09:00:01.662518",
     "date_pt": "9 de dezembro de 2026",
@@ -706,17 +718,5 @@
     "text_en": "The fashion brand partners with French rugmaker Les Éditions de Tapis on nine hand-knotted designs",
     "img": "https://images.pexels.com/photos/30386982/pexels-photo-30386982.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     "source": "https://design-milk.com/reformation-rug-collection-les-editions-de-tapis/"
-  },
-  {
-    "id": "635411710e",
-    "date_iso": "2026-11-09T18:00:03.964430",
-    "date_pt": "9 de novembro de 2026",
-    "date_en": "November 9, 2026",
-    "title_pt": "A New MFA Design Program Prepares Designers for an Evolving Industry",
-    "title_en": "A New MFA Design Program Prepares Designers for an Evolving Industry",
-    "text_pt": "As the role of the designer broadens, SVA’s new MFA degree offers a deeply integrated design education. Apply now to secure your spot in the 2027 cohort by January.",
-    "text_en": "As the role of the designer broadens, SVA’s new MFA degree offers a deeply integrated design education. Apply now to secure your spot in the 2027 cohort by January.",
-    "img": "https://images.pexels.com/photos/19840855/pexels-photo-19840855.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "source": "https://design-milk.com/a-new-mfa-design-program-prepares-designers-for-an-evolving-industry/"
   }
 ]
