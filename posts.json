@@ -1,5 +1,17 @@
 [
   {
+    "id": "1dd3c2c136",
+    "date_iso": "2026-12-09T09:00:01.662518",
+    "date_pt": "9 de dezembro de 2026",
+    "date_en": "December 9, 2026",
+    "title_pt": "Guest House",
+    "title_en": "Guest House",
+    "text_pt": "Mints Design The post Guest House appeared first on Leibal .",
+    "text_en": "Mints Design The post Guest House appeared first on Leibal .",
+    "img": "https://images.pexels.com/photos/18074245/pexels-photo-18074245.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "source": "https://leibal.com/interiors/guest-house/"
+  },
+  {
     "id": "b9f4fd071f",
     "date_iso": "2026-12-08T18:00:03.772561",
     "date_pt": "8 de dezembro de 2026",
@@ -706,17 +718,5 @@
     "text_en": "As the role of the designer broadens, SVA’s new MFA degree offers a deeply integrated design education. Apply now to secure your spot in the 2027 cohort by January.",
     "img": "https://images.pexels.com/photos/19840855/pexels-photo-19840855.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     "source": "https://design-milk.com/a-new-mfa-design-program-prepares-designers-for-an-evolving-industry/"
-  },
-  {
-    "id": "82a63afa8f",
-    "date_iso": "2026-11-09T09:00:02.263900",
-    "date_pt": "9 de novembro de 2026",
-    "date_en": "November 9, 2026",
-    "title_pt": "Houston Center for Contemporary Craft Celebrates 25 Years with Steinbeisser",
-    "title_en": "Houston Center for Contemporary Craft Celebrates 25 Years with Steinbeisser",
-    "text_pt": "For its 25th anniversary, Houston Center for Contemporary Craft partnered with Steinbeisser for an experimental dinner where artist-made tableware challenged the conventions of dining",
-    "text_en": "For its 25th anniversary, Houston Center for Contemporary Craft partnered with Steinbeisser for an experimental dinner where artist-made tableware challenged the conventions of dining",
-    "img": "https://images.pexels.com/photos/323772/pexels-photo-323772.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "source": "https://design-milk.com/steinbeisser-houston-center-contemporary-craft/"
   }
 ]
