@@ -1,5 +1,17 @@
 [
   {
+    "id": "59d766aad6",
+    "date_iso": "2026-12-10T09:00:02.665187",
+    "date_pt": "10 de dezembro de 2026",
+    "date_en": "December 10, 2026",
+    "title_pt": "Inside a brutalist beach retreat in Mexico, open to the rumblings of the ocean",
+    "title_en": "Inside a brutalist beach retreat in Mexico, open to the rumblings of the ocean",
+    "text_pt": "Casa Talá is a contemporary oceanside villa – a brutalist retreat near Puerto Escondido, designed to encourage a slower pace of life",
+    "text_en": "Casa Talá is a contemporary oceanside villa – a brutalist retreat near Puerto Escondido, designed to encourage a slower pace of life",
+    "img": "https://images.pexels.com/photos/39517222/pexels-photo-39517222.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "source": "https://www.wallpaper.com/architecture/residential/casa-tala-brutalist-retreat-mexico"
+  },
+  {
     "id": "c4bdfc101d",
     "date_iso": "2026-12-09T18:00:03.165098",
     "date_pt": "9 de dezembro de 2026",
@@ -706,17 +718,5 @@
     "text_en": "Powerhouse Parramatta opens this week, its architecture by Moreau Kusunoki the backdrop to a slew of local and international designers and artists in this multi-layered home for creativity in Sydney, Australia",
     "img": "https://images.pexels.com/photos/40211701/pexels-photo-40211701.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     "source": "https://www.wallpaper.com/architecture/public-buildings/powerhouse-parramatta-australia"
-  },
-  {
-    "id": "6bcc8005e3",
-    "date_iso": "2026-11-10T09:00:02.376241",
-    "date_pt": "10 de novembro de 2026",
-    "date_en": "November 10, 2026",
-    "title_pt": "Reformation Steps Into Home Design With Its First Rug Collection",
-    "title_en": "Reformation Steps Into Home Design With Its First Rug Collection",
-    "text_pt": "The fashion brand partners with French rugmaker Les Éditions de Tapis on nine hand-knotted designs",
-    "text_en": "The fashion brand partners with French rugmaker Les Éditions de Tapis on nine hand-knotted designs",
-    "img": "https://images.pexels.com/photos/30386982/pexels-photo-30386982.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "source": "https://design-milk.com/reformation-rug-collection-les-editions-de-tapis/"
   }
 ]
