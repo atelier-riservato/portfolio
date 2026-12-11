@@ -1,5 +1,17 @@
 [
   {
+    "id": "bd6b46b718",
+    "date_iso": "2026-12-11T18:00:04.083277",
+    "date_pt": "11 de dezembro de 2026",
+    "date_en": "December 11, 2026",
+    "title_pt": "Arcos Apartment / PS | Pascali Semerdjian Arquitetos",
+    "title_en": "Arcos Apartment / PS | Pascali Semerdjian Arquitetos",
+    "text_pt": "Located in a 509 m² penthouse in the Jardins neighborhood in São Paulo, the Arcos Apartment is designed by PS Arquitetos for a young couple – he Brazilian, she Taiwanese – who wanted a home that could accommodate family life while offering a generous area for entertaining.",
+    "text_en": "Located in a 509 m² penthouse in the Jardins neighborhood in São Paulo, the Arcos Apartment is designed by PS Arquitetos for a young couple – he Brazilian, she Taiwanese – who wanted a home that could accommodate family life while offering a generous area for entertaining.",
+    "img": "https://images.pexels.com/photos/18074245/pexels-photo-18074245.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "source": "https://www.archdaily.com/1190184/arcos-apartment-ps-pascali-semerdjian-arquitetos"
+  },
+  {
     "id": "aeb9845435",
     "date_iso": "2026-12-11T09:00:02.789584",
     "date_pt": "11 de dezembro de 2026",
@@ -706,17 +718,5 @@
     "text_en": "Studio Razavi The post Mountain House IV appeared first on Leibal .",
     "img": "https://images.pexels.com/photos/12763150/pexels-photo-12763150.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     "source": "https://leibal.com/interiors/mountain-house-iv/"
-  },
-  {
-    "id": "7de900c8b8",
-    "date_iso": "2026-11-11T18:00:02.967360",
-    "date_pt": "11 de novembro de 2026",
-    "date_en": "November 11, 2026",
-    "title_pt": "Reviving an Enduring Emblem of Simplicity, Loll Designs Launches the Here and There Collection",
-    "title_en": "Reviving an Enduring Emblem of Simplicity, Loll Designs Launches the Here and There Collection",
-    "text_pt": "Developed in collaboration with design studio Argenta Park, the “people and nature first” brand reprises conservationist Aldo Leopold’s humble yet ingenious bench as a family of low-maintenance, sustainable outdoor furnishings.",
-    "text_en": "Developed in collaboration with design studio Argenta Park, the “people and nature first” brand reprises conservationist Aldo Leopold’s humble yet ingenious bench as a family of low-maintenance, sustainable outdoor furnishings.",
-    "img": "https://images.pexels.com/photos/1955549/pexels-photo-1955549.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "source": "https://design-milk.com/loll-designs-launches-the-here-and-there-collection/"
   }
 ]
