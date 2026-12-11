@@ -1,5 +1,17 @@
 [
   {
+    "id": "aeb9845435",
+    "date_iso": "2026-12-11T09:00:02.789584",
+    "date_pt": "11 de dezembro de 2026",
+    "date_en": "December 11, 2026",
+    "title_pt": "The Brazilian Pavilion Explores Craft, Memory, and National Identity at the 2027 Venice Architecture Biennale",
+    "title_en": "The Brazilian Pavilion Explores Craft, Memory, and National Identity at the 2027 Venice Architecture Biennale",
+    "text_pt": "Architects Naia Alban Suarez, João Carlos Ferreira, and Pedro Alban Calmon will serve as curators of the Brazilian Pavilion at the 20th International Architecture Exhibition – La Biennale di Venezia .",
+    "text_en": "Architects Naia Alban Suarez, João Carlos Ferreira, and Pedro Alban Calmon will serve as curators of the Brazilian Pavilion at the 20th International Architecture Exhibition – La Biennale di Venezia .",
+    "img": "https://images.pexels.com/photos/25551945/pexels-photo-25551945.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "source": "https://www.archdaily.com/1190144/the-brazilian-pavilion-explores-craft-memory-and-national-identity-at-the-2027-venice-architecture-biennale"
+  },
+  {
     "id": "311ecd79ef",
     "date_iso": "2026-12-10T18:00:03.576039",
     "date_pt": "10 de dezembro de 2026",
@@ -706,17 +718,5 @@
     "text_en": "Developed in collaboration with design studio Argenta Park, the “people and nature first” brand reprises conservationist Aldo Leopold’s humble yet ingenious bench as a family of low-maintenance, sustainable outdoor furnishings.",
     "img": "https://images.pexels.com/photos/1955549/pexels-photo-1955549.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     "source": "https://design-milk.com/loll-designs-launches-the-here-and-there-collection/"
-  },
-  {
-    "id": "e563c6e19a",
-    "date_iso": "2026-11-11T09:00:01.605117",
-    "date_pt": "11 de novembro de 2026",
-    "date_en": "November 11, 2026",
-    "title_pt": "Reading the City from Above: Drone Imagery and the Material Layers of Urban Environments",
-    "title_en": "Reading the City from Above: Drone Imagery and the Material Layers of Urban Environments",
-    "text_pt": "Beyond their buildings, infrastructure, and streets, cities can be understood as territories shaped by materials, resources, and processes of transformation that define their physical environments.",
-    "text_en": "Beyond their buildings, infrastructure, and streets, cities can be understood as territories shaped by materials, resources, and processes of transformation that define their physical environments.",
-    "img": "https://images.pexels.com/photos/18074245/pexels-photo-18074245.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "source": "https://www.archdaily.com/1188215/reading-the-city-from-above-drone-imagery-and-the-material-layers-of-urban-environments"
   }
 ]
