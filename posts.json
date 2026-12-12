@@ -1,5 +1,17 @@
 [
   {
+    "id": "a2a0a6dc8f",
+    "date_iso": "2026-12-12T18:00:02.465963",
+    "date_pt": "12 de dezembro de 2026",
+    "date_en": "December 12, 2026",
+    "title_pt": "The Strange and Wonderful World of Design Miami 2026",
+    "title_en": "The Strange and Wonderful World of Design Miami 2026",
+    "text_pt": "From imagined organisms to inventive material explorations, this year’s fair rewarded curiosity and a closer look",
+    "text_en": "From imagined organisms to inventive material explorations, this year’s fair rewarded curiosity and a closer look",
+    "img": "https://images.pexels.com/photos/19840855/pexels-photo-19840855.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "source": "https://design-milk.com/design-miami-2026-highlights/"
+  },
+  {
     "id": "45b928a5fa",
     "date_iso": "2026-12-12T09:00:02.508087",
     "date_pt": "12 de dezembro de 2026",
@@ -706,17 +718,5 @@
     "text_en": "Industrial architecture, locally sourced materials, and South African craftsmanship create a contemporary hotel rooted in the city’s waterfront history",
     "img": "https://images.pexels.com/photos/5511098/pexels-photo-5511098.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     "source": "https://design-milk.com/cape-town-edition-nerihu/"
-  },
-  {
-    "id": "343422b244",
-    "date_iso": "2026-11-12T18:00:02.791617",
-    "date_pt": "12 de novembro de 2026",
-    "date_en": "November 12, 2026",
-    "title_pt": "ROOM’s Designers on Design Series Returns with A Story of Hospitality and Human Connection",
-    "title_en": "ROOM’s Designers on Design Series Returns with A Story of Hospitality and Human Connection",
-    "text_pt": "In the latest episode, industry icon Anda Andrei and award-winning designer Matthew Goodrich discuss the ups and downs of hospitality design, creative inspirations, and more",
-    "text_en": "In the latest episode, industry icon Anda Andrei and award-winning designer Matthew Goodrich discuss the ups and downs of hospitality design, creative inspirations, and more",
-    "img": "https://images.pexels.com/photos/39142251/pexels-photo-39142251.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "source": "https://design-milk.com/rooms-designers-on-design-series-returns-with-a-story-of-hospitality-and-human-connection/"
   }
 ]
