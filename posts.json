@@ -1,5 +1,17 @@
 [
   {
+    "id": "45b928a5fa",
+    "date_iso": "2026-12-12T09:00:02.508087",
+    "date_pt": "12 de dezembro de 2026",
+    "date_en": "December 12, 2026",
+    "title_pt": "Arce Apartment / Fallone Studio",
+    "title_en": "Arce Apartment / Fallone Studio",
+    "text_pt": "With open views over Boulevard Chenaut and surrounded by the urban greenery of Cañitas, Departamento Arce reimagines a conventional corner apartment as a fluid home shaped by light, outlook and its owner's way of living.",
+    "text_en": "With open views over Boulevard Chenaut and surrounded by the urban greenery of Cañitas, Departamento Arce reimagines a conventional corner apartment as a fluid home shaped by light, outlook and its owner's way of living.",
+    "img": "https://images.pexels.com/photos/5825574/pexels-photo-5825574.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "source": "https://www.archdaily.com/1189843/arce-apartment-fallone-studio"
+  },
+  {
     "id": "bd6b46b718",
     "date_iso": "2026-12-11T18:00:04.083277",
     "date_pt": "11 de dezembro de 2026",
@@ -706,17 +718,5 @@
     "text_en": "In the latest episode, industry icon Anda Andrei and award-winning designer Matthew Goodrich discuss the ups and downs of hospitality design, creative inspirations, and more",
     "img": "https://images.pexels.com/photos/39142251/pexels-photo-39142251.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     "source": "https://design-milk.com/rooms-designers-on-design-series-returns-with-a-story-of-hospitality-and-human-connection/"
-  },
-  {
-    "id": "38c60b3004",
-    "date_iso": "2026-11-12T09:00:01.396620",
-    "date_pt": "12 de novembro de 2026",
-    "date_en": "November 12, 2026",
-    "title_pt": "Mountain House IV",
-    "title_en": "Mountain House IV",
-    "text_pt": "Studio Razavi The post Mountain House IV appeared first on Leibal .",
-    "text_en": "Studio Razavi The post Mountain House IV appeared first on Leibal .",
-    "img": "https://images.pexels.com/photos/12763150/pexels-photo-12763150.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "source": "https://leibal.com/interiors/mountain-house-iv/"
   }
 ]
