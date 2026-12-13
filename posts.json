@@ -1,5 +1,17 @@
 [
   {
+    "id": "61028467ac",
+    "date_iso": "2026-12-13T09:00:02.108375",
+    "date_pt": "13 de dezembro de 2026",
+    "date_en": "December 13, 2026",
+    "title_pt": "Guest House Ericsson / DinellJohansson",
+    "title_en": "Guest House Ericsson / DinellJohansson",
+    "text_pt": "Björn Ericsson is like a brother, if an office can have a brother. He doesn't work at DinellJohansson but is always around in some way or another. At their first party he served hot dogs from a cargo bike. Always helpful, always with a charming smile.",
+    "text_en": "Björn Ericsson is like a brother, if an office can have a brother. He doesn't work at DinellJohansson but is always around in some way or another. At their first party he served hot dogs from a cargo bike. Always helpful, always with a charming smile.",
+    "img": "https://images.pexels.com/photos/1955549/pexels-photo-1955549.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "source": "https://www.archdaily.com/1189215/guest-house-ericsson-dinelljohansson"
+  },
+  {
     "id": "a2a0a6dc8f",
     "date_iso": "2026-12-12T18:00:02.465963",
     "date_pt": "12 de dezembro de 2026",
@@ -706,17 +718,5 @@
     "text_en": "Swiss designer Alex Hochstrasser reflects on the creation of Bilibo, the deceptively simple toy that has inspired open-ended play for 25 years",
     "img": "https://images.pexels.com/photos/5825574/pexels-photo-5825574.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     "source": "https://design-milk.com/bilibo-toy-25th-anniversary/"
-  },
-  {
-    "id": "9304a6d779",
-    "date_iso": "2026-11-13T09:00:01.629911",
-    "date_pt": "13 de novembro de 2026",
-    "date_en": "November 13, 2026",
-    "title_pt": "Neri&Hu Reinterprets Cape Town’s Maritime Heritage for Edition",
-    "title_en": "Neri&Hu Reinterprets Cape Town’s Maritime Heritage for Edition",
-    "text_pt": "Industrial architecture, locally sourced materials, and South African craftsmanship create a contemporary hotel rooted in the city’s waterfront history",
-    "text_en": "Industrial architecture, locally sourced materials, and South African craftsmanship create a contemporary hotel rooted in the city’s waterfront history",
-    "img": "https://images.pexels.com/photos/5511098/pexels-photo-5511098.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "source": "https://design-milk.com/cape-town-edition-nerihu/"
   }
 ]
