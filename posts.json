@@ -1,5 +1,17 @@
 [
   {
+    "id": "6b03b09dc9",
+    "date_iso": "2026-12-14T18:00:03.362900",
+    "date_pt": "14 de dezembro de 2026",
+    "date_en": "December 14, 2026",
+    "title_pt": "Fair and The Hudson Company Bring Hudson Valley Craft to Los Angeles",
+    "title_en": "Fair and The Hudson Company Bring Hudson Valley Craft to Los Angeles",
+    "text_pt": "The shared showroom explores the relationship between architectural materials, handcrafted furniture, and California living",
+    "text_en": "The shared showroom explores the relationship between architectural materials, handcrafted furniture, and California living",
+    "img": "https://images.pexels.com/photos/705194/pexels-photo-705194.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "source": "https://design-milk.com/fair-hudson-company-los-angeles-showroom/"
+  },
+  {
     "id": "a69e8baf8e",
     "date_iso": "2026-12-14T09:00:02.084037",
     "date_pt": "14 de dezembro de 2026",
@@ -706,17 +718,5 @@
     "text_en": "The small Eastern European nation is the least visited country in its region; but Moldova's history of Soviet-era modernism and brutalism is worth exploring",
     "img": "https://images.pexels.com/photos/37857082/pexels-photo-37857082.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     "source": "https://www.wallpaper.com/architecture/brutalism-in-moldova"
-  },
-  {
-    "id": "b2e702f47e",
-    "date_iso": "2026-11-14T18:00:02.181503",
-    "date_pt": "14 de novembro de 2026",
-    "date_en": "November 14, 2026",
-    "title_pt": "This beachside office in Thailand, made of reclaimed elements, is our new favourite workspace",
-    "title_en": "This beachside office in Thailand, made of reclaimed elements, is our new favourite workspace",
-    "text_pt": "Boonserm Premthada designs a breezy Khao Lak office arranged across four separate buildings and connected by decks and walkways",
-    "text_en": "Boonserm Premthada designs a breezy Khao Lak office arranged across four separate buildings and connected by decks and walkways",
-    "img": "https://images.pexels.com/photos/14809401/pexels-photo-14809401.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "source": "https://www.wallpaper.com/architecture/office/khao-lak-office-boonserm-bangkok-project-studio-thailand"
   }
 ]
