@@ -1,5 +1,17 @@
 [
   {
+    "id": "8cff7106b8",
+    "date_iso": "2026-12-15T09:00:02.276200",
+    "date_pt": "15 de dezembro de 2026",
+    "date_en": "December 15, 2026",
+    "title_pt": "Printed Matter: 15 Architecture Books from 2026",
+    "title_en": "Printed Matter: 15 Architecture Books from 2026",
+    "text_pt": "Much of the 2026 architectural discourse occurred online, as artificial intelligence infiltrated architectural offices, ateliers, institutions, and schools faster than the discipline could determine how to respond.",
+    "text_en": "Much of the 2026 architectural discourse occurred online, as artificial intelligence infiltrated architectural offices, ateliers, institutions, and schools faster than the discipline could determine how to respond.",
+    "img": "https://images.pexels.com/photos/12763150/pexels-photo-12763150.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "source": "https://www.archdaily.com/1189829/printed-matter-15-architecture-books-from-2026"
+  },
+  {
     "id": "6b03b09dc9",
     "date_iso": "2026-12-14T18:00:03.362900",
     "date_pt": "14 de dezembro de 2026",
@@ -706,17 +718,5 @@
     "text_en": "'S.M.A.R.T.' Campus Combines Three Schools on One Site - The Agnews campus seamlessly integrates separate elementary, middle, and high schools on a single 55-acre site, which was once home to a historic mental health facility.",
     "img": "https://images.pexels.com/photos/408847/pexels-photo-408847.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     "source": "https://www.archdaily.com/1006617/agnews-k12-campus-lpa-design-studios"
-  },
-  {
-    "id": "332e2f0d15",
-    "date_iso": "2026-11-15T09:00:02.226162",
-    "date_pt": "15 de novembro de 2026",
-    "date_en": "November 15, 2026",
-    "title_pt": "Discover brutalism in Moldova, Europe’s lesser-known architectural gem",
-    "title_en": "Discover brutalism in Moldova, Europe’s lesser-known architectural gem",
-    "text_pt": "The small Eastern European nation is the least visited country in its region; but Moldova's history of Soviet-era modernism and brutalism is worth exploring",
-    "text_en": "The small Eastern European nation is the least visited country in its region; but Moldova's history of Soviet-era modernism and brutalism is worth exploring",
-    "img": "https://images.pexels.com/photos/37857082/pexels-photo-37857082.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "source": "https://www.wallpaper.com/architecture/brutalism-in-moldova"
   }
 ]
