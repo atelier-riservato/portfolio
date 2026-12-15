@@ -1,5 +1,17 @@
 [
   {
+    "id": "840137a5d5",
+    "date_iso": "2026-12-15T18:00:03.182148",
+    "date_pt": "15 de dezembro de 2026",
+    "date_en": "December 15, 2026",
+    "title_pt": "Espacio Aguacate",
+    "title_en": "Espacio Aguacate",
+    "text_pt": "ALE ESTUDIO The post Espacio Aguacate appeared first on Leibal .",
+    "text_en": "ALE ESTUDIO The post Espacio Aguacate appeared first on Leibal .",
+    "img": "https://images.pexels.com/photos/39517222/pexels-photo-39517222.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "source": "https://leibal.com/interiors/espacio-aguacate/"
+  },
+  {
     "id": "8cff7106b8",
     "date_iso": "2026-12-15T09:00:02.276200",
     "date_pt": "15 de dezembro de 2026",
@@ -706,17 +718,5 @@
     "text_en": "Luoyang Zhinei Space Design The post East-Facing Apartment appeared first on Leibal .",
     "img": "https://images.pexels.com/photos/39078818/pexels-photo-39078818.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     "source": "https://leibal.com/interiors/east-facing-apartment/"
-  },
-  {
-    "id": "7a6efee896",
-    "date_iso": "2026-11-15T18:00:02.167280",
-    "date_pt": "15 de novembro de 2026",
-    "date_en": "November 15, 2026",
-    "title_pt": "Agnews K12 Campus / LPA",
-    "title_en": "Agnews K12 Campus / LPA",
-    "text_pt": "'S.M.A.R.T.' Campus Combines Three Schools on One Site - The Agnews campus seamlessly integrates separate elementary, middle, and high schools on a single 55-acre site, which was once home to a historic mental health facility.",
-    "text_en": "'S.M.A.R.T.' Campus Combines Three Schools on One Site - The Agnews campus seamlessly integrates separate elementary, middle, and high schools on a single 55-acre site, which was once home to a historic mental health facility.",
-    "img": "https://images.pexels.com/photos/408847/pexels-photo-408847.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "source": "https://www.archdaily.com/1006617/agnews-k12-campus-lpa-design-studios"
   }
 ]
