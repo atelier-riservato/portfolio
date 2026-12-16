@@ -1,5 +1,17 @@
 [
   {
+    "id": "ca8697477e",
+    "date_iso": "2026-12-16T18:00:02.679750",
+    "date_pt": "16 de dezembro de 2026",
+    "date_en": "December 16, 2026",
+    "title_pt": "JNcQUOI House brings a new kind of Portuguese luxury to Lisbon",
+    "title_en": "JNcQUOI House brings a new kind of Portuguese luxury to Lisbon",
+    "text_pt": "On Avenida da Liberdade, Lisbon’s grandest boulevard, JNcQUOI House brings together the considered interiors of Vincent Van Duysen, an intimate 16-room hotel and some of the city’s most exciting dining",
+    "text_en": "On Avenida da Liberdade, Lisbon’s grandest boulevard, JNcQUOI House brings together the considered interiors of Vincent Van Duysen, an intimate 16-room hotel and some of the city’s most exciting dining",
+    "img": "https://images.pexels.com/photos/1188834/pexels-photo-1188834.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "source": "https://www.wallpaper.com/travel/hotels/jncquoi-house-brings-a-new-kind-of-portuguese-luxury-to-lisbon"
+  },
+  {
     "id": "3719537f92",
     "date_iso": "2026-12-16T09:00:02.339267",
     "date_pt": "16 de dezembro de 2026",
@@ -706,17 +718,5 @@
     "text_en": "Ryan Leidner Architecture The post Precita House appeared first on Leibal .",
     "img": "https://images.pexels.com/photos/18074245/pexels-photo-18074245.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     "source": "https://leibal.com/interiors/precita-house/"
-  },
-  {
-    "id": "b0923b23b2",
-    "date_iso": "2026-11-16T18:00:03.166417",
-    "date_pt": "16 de novembro de 2026",
-    "date_en": "November 16, 2026",
-    "title_pt": "FEEL AND JOY",
-    "title_en": "FEEL AND JOY",
-    "text_pt": "Water Team Design The post FEEL AND JOY appeared first on Leibal .",
-    "text_en": "Water Team Design The post FEEL AND JOY appeared first on Leibal .",
-    "img": "https://images.pexels.com/photos/40211701/pexels-photo-40211701.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "source": "https://leibal.com/interiors/feel-and-joy/"
   }
 ]
