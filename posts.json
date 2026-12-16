@@ -1,5 +1,17 @@
 [
   {
+    "id": "3719537f92",
+    "date_iso": "2026-12-16T09:00:02.339267",
+    "date_pt": "16 de dezembro de 2026",
+    "date_en": "December 16, 2026",
+    "title_pt": "Wallpaper* Design Awards 2027: City of the Year shortlist",
+    "title_en": "Wallpaper* Design Awards 2027: City of the Year shortlist",
+    "text_pt": "The Wallpaper* Design Awards 2027 City of the Year shortlist includes Abu Dhabi, Athens, Bangkok, Shenzhen and Toronto",
+    "text_en": "The Wallpaper* Design Awards 2027 City of the Year shortlist includes Abu Dhabi, Athens, Bangkok, Shenzhen and Toronto",
+    "img": "https://images.pexels.com/photos/14613821/pexels-photo-14613821.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "source": "https://www.wallpaper.com/travel/wallpaper-design-awards-2027-city-of-the-year-shortlist"
+  },
+  {
     "id": "840137a5d5",
     "date_iso": "2026-12-15T18:00:03.182148",
     "date_pt": "15 de dezembro de 2026",
@@ -706,17 +718,5 @@
     "text_en": "Water Team Design The post FEEL AND JOY appeared first on Leibal .",
     "img": "https://images.pexels.com/photos/40211701/pexels-photo-40211701.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     "source": "https://leibal.com/interiors/feel-and-joy/"
-  },
-  {
-    "id": "66a3cf6f32",
-    "date_iso": "2026-11-16T09:00:01.683293",
-    "date_pt": "16 de novembro de 2026",
-    "date_en": "November 16, 2026",
-    "title_pt": "East-Facing Apartment",
-    "title_en": "East-Facing Apartment",
-    "text_pt": "Luoyang Zhinei Space Design The post East-Facing Apartment appeared first on Leibal .",
-    "text_en": "Luoyang Zhinei Space Design The post East-Facing Apartment appeared first on Leibal .",
-    "img": "https://images.pexels.com/photos/39078818/pexels-photo-39078818.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "source": "https://leibal.com/interiors/east-facing-apartment/"
   }
 ]
