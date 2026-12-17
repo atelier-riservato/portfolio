@@ -1,5 +1,17 @@
 [
   {
+    "id": "7307d827bb",
+    "date_iso": "2026-12-17T09:00:01.783355",
+    "date_pt": "17 de dezembro de 2026",
+    "date_en": "December 17, 2026",
+    "title_pt": "These twin houses in Mexico are a family affair",
+    "title_en": "These twin houses in Mexico are a family affair",
+    "text_pt": "Designed for two siblings, Rejas Houses in Avándaro in the State of Mexico, are open to the elements, and each other",
+    "text_en": "Designed for two siblings, Rejas Houses in Avándaro in the State of Mexico, are open to the elements, and each other",
+    "img": "https://images.pexels.com/photos/19740269/pexels-photo-19740269.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "source": "https://www.wallpaper.com/architecture/residential/rejas-twin-houses-ppaa-avandaro"
+  },
+  {
     "id": "ca8697477e",
     "date_iso": "2026-12-16T18:00:02.679750",
     "date_pt": "16 de dezembro de 2026",
@@ -706,17 +718,5 @@
     "text_en": "Before he was the most famous architect in the world, Kahn turned his sights to the small midwestern city",
     "img": "https://images.pexels.com/photos/10508622/pexels-photo-10508622.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     "source": "https://www.wallpaper.com/architecture/public-buildings/louis-kahn-arts-united-center-fort-wayne-indiana"
-  },
-  {
-    "id": "b13241283b",
-    "date_iso": "2026-11-17T09:00:01.795162",
-    "date_pt": "17 de novembro de 2026",
-    "date_en": "November 17, 2026",
-    "title_pt": "Precita House",
-    "title_en": "Precita House",
-    "text_pt": "Ryan Leidner Architecture The post Precita House appeared first on Leibal .",
-    "text_en": "Ryan Leidner Architecture The post Precita House appeared first on Leibal .",
-    "img": "https://images.pexels.com/photos/18074245/pexels-photo-18074245.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "source": "https://leibal.com/interiors/precita-house/"
   }
 ]
