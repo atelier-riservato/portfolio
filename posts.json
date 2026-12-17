@@ -1,5 +1,17 @@
 [
   {
+    "id": "a81c90edab",
+    "date_iso": "2026-12-17T18:00:03.368218",
+    "date_pt": "17 de dezembro de 2026",
+    "date_en": "December 17, 2026",
+    "title_pt": "Villa Truc is a sculptural vision among the Catalan pines",
+    "title_en": "Villa Truc is a sculptural vision among the Catalan pines",
+    "text_pt": "A new house in the heart of the Catalan landscape shields its occupants from the sun and draws on art, history and theory",
+    "text_en": "A new house in the heart of the Catalan landscape shields its occupants from the sun and draws on art, history and theory",
+    "img": "https://images.pexels.com/photos/33257665/pexels-photo-33257665.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "source": "https://www.wallpaper.com/architecture/residential/villa-truc-jaime-prous-architects-spain"
+  },
+  {
     "id": "7307d827bb",
     "date_iso": "2026-12-17T09:00:01.783355",
     "date_pt": "17 de dezembro de 2026",
@@ -706,17 +718,5 @@
     "text_en": "Kvareli Foundation for Contemporary Art opens in Georgia, showing off its expansive collection in a brand-new building by Tbilisi-based architectural practice Midamo",
     "img": "https://images.pexels.com/photos/19740269/pexels-photo-19740269.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     "source": "https://www.wallpaper.com/architecture/kvareli-foundation-georgia"
-  },
-  {
-    "id": "750dbc2a8a",
-    "date_iso": "2026-11-17T18:00:03.783051",
-    "date_pt": "17 de novembro de 2026",
-    "date_en": "November 17, 2026",
-    "title_pt": "Louis Kahn only designed one theatre. It now sings anew in Fort Wayne, Indiana",
-    "title_en": "Louis Kahn only designed one theatre. It now sings anew in Fort Wayne, Indiana",
-    "text_pt": "Before he was the most famous architect in the world, Kahn turned his sights to the small midwestern city",
-    "text_en": "Before he was the most famous architect in the world, Kahn turned his sights to the small midwestern city",
-    "img": "https://images.pexels.com/photos/10508622/pexels-photo-10508622.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "source": "https://www.wallpaper.com/architecture/public-buildings/louis-kahn-arts-united-center-fort-wayne-indiana"
   }
 ]
