@@ -1,5 +1,17 @@
 [
   {
+    "id": "5a8953ab93",
+    "date_iso": "2026-12-18T18:00:03.565289",
+    "date_pt": "18 de dezembro de 2026",
+    "date_en": "December 18, 2026",
+    "title_pt": "Sacavém Building / ÔCO",
+    "title_en": "Sacavém Building / ÔCO",
+    "text_pt": "Designed during the Covid-19 pandemic, this residential building in Sacavém treats the balcony as an extra room, a working, planted outdoor space for every home.",
+    "text_en": "Designed during the Covid-19 pandemic, this residential building in Sacavém treats the balcony as an extra room, a working, planted outdoor space for every home.",
+    "img": "https://images.pexels.com/photos/16808496/pexels-photo-16808496.png?auto=compress&cs=tinysrgb&h=650&w=940",
+    "source": "https://www.archdaily.com/1190234/sacavem-building-oco"
+  },
+  {
     "id": "c995032307",
     "date_iso": "2026-12-18T09:00:01.671323",
     "date_pt": "18 de dezembro de 2026",
@@ -706,17 +718,5 @@
     "text_en": "Designed to meet the changing needs of the life sciences and technology sectors, Geneo introduces a new generation of science park development.",
     "img": "https://images.pexels.com/photos/36631701/pexels-photo-36631701.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     "source": "https://www.archdaily.com/1188665/geneo-serie-architects-plus-multiply-architects-plus-surbana-jurong"
-  },
-  {
-    "id": "2cd6480798",
-    "date_iso": "2026-11-18T18:00:03.865105",
-    "date_pt": "18 de novembro de 2026",
-    "date_en": "November 18, 2026",
-    "title_pt": "Discover the ‘Klismos’ chair and dive into a Greek-evocative design odyssey",
-    "title_en": "Discover the ‘Klismos’ chair and dive into a Greek-evocative design odyssey",
-    "text_pt": "We put contemporary reinterpretations of ancient classical designs on a pedestal for a Wallpaper* interiors shoot, an odyssey of Greek-evocative glory led by TH Robsjohn-Gibbings' ‘Klismos’ chair",
-    "text_en": "We put contemporary reinterpretations of ancient classical designs on a pedestal for a Wallpaper* interiors shoot, an odyssey of Greek-evocative glory led by TH Robsjohn-Gibbings' ‘Klismos’ chair",
-    "img": "https://images.pexels.com/photos/31735042/pexels-photo-31735042.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "source": "https://www.wallpaper.com/design-interiors/furniture/klismos-chair"
   }
 ]
