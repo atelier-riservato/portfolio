@@ -1,5 +1,17 @@
 [
   {
+    "id": "b11782335c",
+    "date_iso": "2026-12-19T09:00:01.889678",
+    "date_pt": "19 de dezembro de 2026",
+    "date_en": "December 19, 2026",
+    "title_pt": "Highbury Hill Garden Studio",
+    "title_en": "Highbury Hill Garden Studio",
+    "text_pt": "O’Sullivan Skoufoglou Architects The post Highbury Hill Garden Studio appeared first on Leibal .",
+    "text_en": "O’Sullivan Skoufoglou Architects The post Highbury Hill Garden Studio appeared first on Leibal .",
+    "img": "https://images.pexels.com/photos/30776070/pexels-photo-30776070.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "source": "https://leibal.com/interiors/highbury-hill-garden-studio/"
+  },
+  {
     "id": "5a8953ab93",
     "date_iso": "2026-12-18T18:00:03.565289",
     "date_pt": "18 de dezembro de 2026",
@@ -706,17 +718,5 @@
     "text_en": "From retractable saunas to immersive ice rooms, the German company is exploring how engineering, materials, and technology can reshape traditional wellness rituals",
     "img": "https://images.pexels.com/photos/13083032/pexels-photo-13083032.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     "source": "https://design-milk.com/klafs-sauna-design/"
-  },
-  {
-    "id": "e09f4f6157",
-    "date_iso": "2026-11-19T09:00:02.271978",
-    "date_pt": "19 de novembro de 2026",
-    "date_en": "November 19, 2026",
-    "title_pt": "Geneo / Serie Architects + Multiply Architects + Surbana Jurong",
-    "title_en": "Geneo / Serie Architects + Multiply Architects + Surbana Jurong",
-    "text_pt": "Designed to meet the changing needs of the life sciences and technology sectors, Geneo introduces a new generation of science park development.",
-    "text_en": "Designed to meet the changing needs of the life sciences and technology sectors, Geneo introduces a new generation of science park development.",
-    "img": "https://images.pexels.com/photos/36631701/pexels-photo-36631701.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "source": "https://www.archdaily.com/1188665/geneo-serie-architects-plus-multiply-architects-plus-surbana-jurong"
   }
 ]
