@@ -1,5 +1,17 @@
 [
   {
+    "id": "47a2cdd8be",
+    "date_iso": "2026-12-19T18:00:02.670519",
+    "date_pt": "19 de dezembro de 2026",
+    "date_en": "December 19, 2026",
+    "title_pt": "How We Host: Interior design studio Meyer Davis on throwing the perfect party",
+    "title_en": "How We Host: Interior design studio Meyer Davis on throwing the perfect party",
+    "text_pt": "With clients including Rosewood, W Hotels, and the Ritz-Carlton, we speak with Will Meyer and Gray Davis on how to entertain with style",
+    "text_en": "With clients including Rosewood, W Hotels, and the Ritz-Carlton, we speak with Will Meyer and Gray Davis on how to entertain with style",
+    "img": "https://images.pexels.com/photos/13083032/pexels-photo-13083032.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "source": "https://www.wallpaper.com/entertaining/hosting/meyer-davis-how-we-host"
+  },
+  {
     "id": "b11782335c",
     "date_iso": "2026-12-19T09:00:01.889678",
     "date_pt": "19 de dezembro de 2026",
@@ -706,17 +718,5 @@
     "text_en": "Mexico-based COLECTIVO C733 was named the inaugural recipient of the Siza Award for public architecture, established by the Serralves Foundation .",
     "img": "https://images.pexels.com/photos/36631701/pexels-photo-36631701.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     "source": "https://www.archdaily.com/1188983/mexican-studio-colectivo-c733-named-first-recipient-of-the-siza-award-for-public-architecture"
-  },
-  {
-    "id": "a1118de18e",
-    "date_iso": "2026-11-19T18:00:02.869711",
-    "date_pt": "19 de novembro de 2026",
-    "date_en": "November 19, 2026",
-    "title_pt": "How Klafs Is Rethinking the Sauna Through Design",
-    "title_en": "How Klafs Is Rethinking the Sauna Through Design",
-    "text_pt": "From retractable saunas to immersive ice rooms, the German company is exploring how engineering, materials, and technology can reshape traditional wellness rituals",
-    "text_en": "From retractable saunas to immersive ice rooms, the German company is exploring how engineering, materials, and technology can reshape traditional wellness rituals",
-    "img": "https://images.pexels.com/photos/13083032/pexels-photo-13083032.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "source": "https://design-milk.com/klafs-sauna-design/"
   }
 ]
