@@ -1,5 +1,17 @@
 [
   {
+    "id": "df0748d022",
+    "date_iso": "2026-12-20T09:00:01.463834",
+    "date_pt": "20 de dezembro de 2026",
+    "date_en": "December 20, 2026",
+    "title_pt": "One to watch: Athanasius Johnson mixes traditional Yoruba concepts and extended reality tech",
+    "title_en": "One to watch: Athanasius Johnson mixes traditional Yoruba concepts and extended reality tech",
+    "text_pt": "One of our emerging designers to watch in 2027, Lagos designer Athanasius Johnson's elegant creations celebrate collaboration and togetherness",
+    "text_en": "One of our emerging designers to watch in 2027, Lagos designer Athanasius Johnson's elegant creations celebrate collaboration and togetherness",
+    "img": "https://images.pexels.com/photos/7518747/pexels-photo-7518747.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "source": "https://www.wallpaper.com/design-interiors/athanasius-johnson-wallpaper-future-icons-2027"
+  },
+  {
     "id": "47a2cdd8be",
     "date_iso": "2026-12-19T18:00:02.670519",
     "date_pt": "19 de dezembro de 2026",
@@ -706,17 +718,5 @@
     "text_en": "SR Studio The post SR House Paros appeared first on Leibal .",
     "img": "https://images.pexels.com/photos/30776070/pexels-photo-30776070.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     "source": "https://leibal.com/a-day-in/sr-house-paros/"
-  },
-  {
-    "id": "5f293e5e77",
-    "date_iso": "2026-11-20T09:00:02.095674",
-    "date_pt": "20 de novembro de 2026",
-    "date_en": "November 20, 2026",
-    "title_pt": "Mexican Studio COLECTIVO C733 Named First Recipient of the Siza Award for Public Architecture",
-    "title_en": "Mexican Studio COLECTIVO C733 Named First Recipient of the Siza Award for Public Architecture",
-    "text_pt": "Mexico-based COLECTIVO C733 was named the inaugural recipient of the Siza Award for public architecture, established by the Serralves Foundation .",
-    "text_en": "Mexico-based COLECTIVO C733 was named the inaugural recipient of the Siza Award for public architecture, established by the Serralves Foundation .",
-    "img": "https://images.pexels.com/photos/36631701/pexels-photo-36631701.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "source": "https://www.archdaily.com/1188983/mexican-studio-colectivo-c733-named-first-recipient-of-the-siza-award-for-public-architecture"
   }
 ]
