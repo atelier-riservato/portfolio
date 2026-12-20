@@ -1,5 +1,17 @@
 [
   {
+    "id": "0dfb6f7052",
+    "date_iso": "2026-12-20T18:00:01.995357",
+    "date_pt": "20 de dezembro de 2026",
+    "date_en": "December 20, 2026",
+    "title_pt": "Södermalm Apartment",
+    "title_en": "Södermalm Apartment",
+    "text_pt": "Studio Escapist The post Södermalm Apartment appeared first on Leibal .",
+    "text_en": "Studio Escapist The post Södermalm Apartment appeared first on Leibal .",
+    "img": "https://images.pexels.com/photos/40318841/pexels-photo-40318841.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "source": "https://leibal.com/interiors/sodermalm-apartment/"
+  },
+  {
     "id": "df0748d022",
     "date_iso": "2026-12-20T09:00:01.463834",
     "date_pt": "20 de dezembro de 2026",
@@ -706,17 +718,5 @@
     "text_en": "The Exhibition Artifact (Artefacto Expositivo) arose from a commission to build a temporary support to exhibit architectural models developed by students of the UNIACC School of Architecture during a celebration of the academic community.",
     "img": "https://images.pexels.com/photos/14779072/pexels-photo-14779072.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     "source": "https://www.archdaily.com/1188961/exhibition-artifact-configuracion-visual"
-  },
-  {
-    "id": "2d46858c4a",
-    "date_iso": "2026-11-20T18:00:02.872614",
-    "date_pt": "20 de novembro de 2026",
-    "date_en": "November 20, 2026",
-    "title_pt": "SR House Paros",
-    "title_en": "SR House Paros",
-    "text_pt": "SR Studio The post SR House Paros appeared first on Leibal .",
-    "text_en": "SR Studio The post SR House Paros appeared first on Leibal .",
-    "img": "https://images.pexels.com/photos/30776070/pexels-photo-30776070.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "source": "https://leibal.com/a-day-in/sr-house-paros/"
   }
 ]
