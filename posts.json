@@ -1,5 +1,17 @@
 [
   {
+    "id": "4b6eaa3260",
+    "date_iso": "2026-12-21T18:00:02.781414",
+    "date_pt": "21 de dezembro de 2026",
+    "date_en": "December 21, 2026",
+    "title_pt": "At JW Anderson’s first New York store, there's a surprise around every corner",
+    "title_en": "At JW Anderson’s first New York store, there's a surprise around every corner",
+    "text_pt": "From Victorian gardening tools to Shaker design influence, the new boutique is am enchanting peek into Jonathan Anderson's universe",
+    "text_en": "From Victorian gardening tools to Shaker design influence, the new boutique is am enchanting peek into Jonathan Anderson's universe",
+    "img": "https://images.pexels.com/photos/11469002/pexels-photo-11469002.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "source": "https://www.wallpaper.com/fashion-beauty/jw-anderson-store-new-york"
+  },
+  {
     "id": "f3ab1c13fa",
     "date_iso": "2026-12-21T09:00:01.412526",
     "date_pt": "21 de dezembro de 2026",
@@ -706,17 +718,5 @@
     "text_en": "FORM/Kouichi Kimura Architects The post Minimalist House appeared first on Leibal .",
     "img": "https://images.pexels.com/photos/39801631/pexels-photo-39801631.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     "source": "https://leibal.com/interiors/minimalist-house/"
-  },
-  {
-    "id": "f1d6299c29",
-    "date_iso": "2026-11-21T18:00:01.883908",
-    "date_pt": "21 de novembro de 2026",
-    "date_en": "November 21, 2026",
-    "title_pt": "House AL / N2B Arquitetura",
-    "title_en": "House AL / N2B Arquitetura",
-    "text_pt": "Located in the Vila do Golf area, House AL was designed to take advantage of the terrain's slope. Divided into three levels, the residence offers privileged views of the landscape, both above and below the treetops, integrating its outdoor area, situated on the lower level, with...",
-    "text_en": "Located in the Vila do Golf area, House AL was designed to take advantage of the terrain's slope. Divided into three levels, the residence offers privileged views of the landscape, both above and below the treetops, integrating its outdoor area, situated on the lower level, with...",
-    "img": "https://images.pexels.com/photos/36631701/pexels-photo-36631701.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "source": "https://www.archdaily.com/1036137/house-al-n2b-arquitetura"
   }
 ]
