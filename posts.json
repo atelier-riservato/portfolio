@@ -1,5 +1,17 @@
 [
   {
+    "id": "f3ab1c13fa",
+    "date_iso": "2026-12-21T09:00:01.412526",
+    "date_pt": "21 de dezembro de 2026",
+    "date_en": "December 21, 2026",
+    "title_pt": "This 2027 horoscope brings design for every star sign",
+    "title_en": "This 2027 horoscope brings design for every star sign",
+    "text_pt": "A brilliant 2027 is in the bag as Italian astrologer Lumpa reveals what’s in store for the new year, and teams up with Wallpaper* to identify the design objects that will enhance your zodiacal destiny",
+    "text_en": "A brilliant 2027 is in the bag as Italian astrologer Lumpa reveals what’s in store for the new year, and teams up with Wallpaper* to identify the design objects that will enhance your zodiacal destiny",
+    "img": "https://images.pexels.com/photos/39801631/pexels-photo-39801631.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "source": "https://www.wallpaper.com/design-interiors/2027-horoscope-design-for-every-star-sign"
+  },
+  {
     "id": "0dfb6f7052",
     "date_iso": "2026-12-20T18:00:01.995357",
     "date_pt": "20 de dezembro de 2026",
@@ -706,17 +718,5 @@
     "text_en": "Located in the Vila do Golf area, House AL was designed to take advantage of the terrain's slope. Divided into three levels, the residence offers privileged views of the landscape, both above and below the treetops, integrating its outdoor area, situated on the lower level, with...",
     "img": "https://images.pexels.com/photos/36631701/pexels-photo-36631701.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     "source": "https://www.archdaily.com/1036137/house-al-n2b-arquitetura"
-  },
-  {
-    "id": "a020e88bcb",
-    "date_iso": "2026-11-21T09:00:01.686818",
-    "date_pt": "21 de novembro de 2026",
-    "date_en": "November 21, 2026",
-    "title_pt": "Exhibition Artifact / Configuración Visual",
-    "title_en": "Exhibition Artifact / Configuración Visual",
-    "text_pt": "The Exhibition Artifact (Artefacto Expositivo) arose from a commission to build a temporary support to exhibit architectural models developed by students of the UNIACC School of Architecture during a celebration of the academic community.",
-    "text_en": "The Exhibition Artifact (Artefacto Expositivo) arose from a commission to build a temporary support to exhibit architectural models developed by students of the UNIACC School of Architecture during a celebration of the academic community.",
-    "img": "https://images.pexels.com/photos/14779072/pexels-photo-14779072.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "source": "https://www.archdaily.com/1188961/exhibition-artifact-configuracion-visual"
   }
 ]
