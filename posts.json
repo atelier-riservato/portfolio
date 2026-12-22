@@ -1,5 +1,17 @@
 [
   {
+    "id": "562b41966e",
+    "date_iso": "2026-12-22T09:00:01.775614",
+    "date_pt": "22 de dezembro de 2026",
+    "date_en": "December 22, 2026",
+    "title_pt": "Cuba Apartment",
+    "title_en": "Cuba Apartment",
+    "text_pt": "mata estudio The post Cuba Apartment appeared first on Leibal .",
+    "text_en": "mata estudio The post Cuba Apartment appeared first on Leibal .",
+    "img": "https://images.pexels.com/photos/27604148/pexels-photo-27604148.png?auto=compress&cs=tinysrgb&h=650&w=940",
+    "source": "https://leibal.com/interiors/cuba-apartment/"
+  },
+  {
     "id": "4b6eaa3260",
     "date_iso": "2026-12-21T18:00:02.781414",
     "date_pt": "21 de dezembro de 2026",
@@ -706,17 +718,5 @@
     "text_en": "Beautifully produced books that invite a closer look at art, architecture, design, and the creative minds behind them",
     "img": "https://images.pexels.com/photos/13865606/pexels-photo-13865606.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     "source": "https://design-milk.com/best-coffee-table-books/"
-  },
-  {
-    "id": "68c8702d6f",
-    "date_iso": "2026-11-22T09:00:02.124992",
-    "date_pt": "22 de novembro de 2026",
-    "date_en": "November 22, 2026",
-    "title_pt": "Minimalist House",
-    "title_en": "Minimalist House",
-    "text_pt": "FORM/Kouichi Kimura Architects The post Minimalist House appeared first on Leibal .",
-    "text_en": "FORM/Kouichi Kimura Architects The post Minimalist House appeared first on Leibal .",
-    "img": "https://images.pexels.com/photos/39801631/pexels-photo-39801631.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "source": "https://leibal.com/interiors/minimalist-house/"
   }
 ]
