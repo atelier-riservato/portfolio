@@ -1,5 +1,17 @@
 [
   {
+    "id": "3013ae9dce",
+    "date_iso": "2026-12-22T18:00:03.484609",
+    "date_pt": "22 de dezembro de 2026",
+    "date_en": "December 22, 2026",
+    "title_pt": "5 Interior Design Trends to Watch in 2027",
+    "title_en": "5 Interior Design Trends to Watch in 2027",
+    "text_pt": "Five architects and designers predict a shift toward playful interiors, earthy palettes, timeworn materials, and spaces that bring us together in the year ahead",
+    "text_en": "Five architects and designers predict a shift toward playful interiors, earthy palettes, timeworn materials, and spaces that bring us together in the year ahead",
+    "img": "https://images.pexels.com/photos/3385354/pexels-photo-3385354.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "source": "https://design-milk.com/2027-interior-design-trends/"
+  },
+  {
     "id": "562b41966e",
     "date_iso": "2026-12-22T09:00:01.775614",
     "date_pt": "22 de dezembro de 2026",
@@ -706,17 +718,5 @@
     "text_en": "Gustav Craft, winner of the inaugural Fendi Design Prize, is paving the way for a bright future with a showcase at Design Miami 2026",
     "img": "https://images.pexels.com/photos/33217595/pexels-photo-33217595.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     "source": "https://www.wallpaper.com/design-interiors/furniture/a-furniture-collection-inspired-by-the-streets-of-rome"
-  },
-  {
-    "id": "f8a447c38a",
-    "date_iso": "2026-11-22T18:00:02.876591",
-    "date_pt": "22 de novembro de 2026",
-    "date_en": "November 22, 2026",
-    "title_pt": "The Best Coffee Table Books for Design Enthusiasts",
-    "title_en": "The Best Coffee Table Books for Design Enthusiasts",
-    "text_pt": "Beautifully produced books that invite a closer look at art, architecture, design, and the creative minds behind them",
-    "text_en": "Beautifully produced books that invite a closer look at art, architecture, design, and the creative minds behind them",
-    "img": "https://images.pexels.com/photos/13865606/pexels-photo-13865606.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "source": "https://design-milk.com/best-coffee-table-books/"
   }
 ]
