@@ -1,5 +1,17 @@
 [
   {
+    "id": "07c37bdedd",
+    "date_iso": "2026-12-23T18:00:03.981011",
+    "date_pt": "23 de dezembro de 2026",
+    "date_en": "December 23, 2026",
+    "title_pt": "Our Top 5 Retail Spaces of 2026",
+    "title_en": "Our Top 5 Retail Spaces of 2026",
+    "text_pt": "A climbing wall in Los Angeles, a jewelry workshop in Florida, and a four-story skincare flagship in Seoul give shoppers a reason to linger",
+    "text_en": "A climbing wall in Los Angeles, a jewelry workshop in Florida, and a four-story skincare flagship in Seoul give shoppers a reason to linger",
+    "img": "https://images.pexels.com/photos/30776070/pexels-photo-30776070.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "source": "https://design-milk.com/most-read-retail-spaces-2026/"
+  },
+  {
     "id": "328e0173e0",
     "date_iso": "2026-12-23T09:00:02.329263",
     "date_pt": "23 de dezembro de 2026",
@@ -706,17 +718,5 @@
     "text_en": "The private house in Kaklebi, near Tbilisi , is composed of a series of timber-clad volumes rather than a single block, arranged to follow the slope of a wooded site and to preserve its existing mature trees.",
     "img": "https://images.pexels.com/photos/5825574/pexels-photo-5825574.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     "source": "https://www.archdaily.com/1188266/private-house-in-kaklebi"
-  },
-  {
-    "id": "4a0dfd38ff",
-    "date_iso": "2026-11-23T18:00:03.675174",
-    "date_pt": "23 de novembro de 2026",
-    "date_en": "November 23, 2026",
-    "title_pt": "TS Building / De Rungs Arquitectos",
-    "title_en": "TS Building / De Rungs Arquitectos",
-    "text_pt": "Built in the 1980s as an office building, the property on Tolstoi Street had fallen into a clear state of disrepair. However, its open-plan layout and the condition of its structure provided the necessary conditions for its adaptation to a new residential program.",
-    "text_en": "Built in the 1980s as an office building, the property on Tolstoi Street had fallen into a clear state of disrepair. However, its open-plan layout and the condition of its structure provided the necessary conditions for its adaptation to a new residential program.",
-    "img": "https://images.pexels.com/photos/41174013/pexels-photo-41174013.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "source": "https://www.archdaily.com/1189081/ts-building-de-rungs-arquitectos"
   }
 ]
