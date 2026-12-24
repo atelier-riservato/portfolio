@@ -1,5 +1,17 @@
 [
   {
+    "id": "9a8387b6d6",
+    "date_iso": "2026-12-24T09:00:01.986278",
+    "date_pt": "24 de dezembro de 2026",
+    "date_en": "December 24, 2026",
+    "title_pt": "How Matthew Auerbach Lets the Stone Lead at Teyo",
+    "title_en": "How Matthew Auerbach Lets the Stone Lead at Teyo",
+    "text_pt": "At the Miami studio, a 10-ton block of marble becomes a kitchen with uninterrupted veining, while rare taupe alabaster gives a pendant its glow",
+    "text_en": "At the Miami studio, a 10-ton block of marble becomes a kitchen with uninterrupted veining, while rare taupe alabaster gives a pendant its glow",
+    "img": "https://images.pexels.com/photos/37857082/pexels-photo-37857082.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "source": "https://design-milk.com/matthew-auerbach-teyo-stone-design/"
+  },
+  {
     "id": "07c37bdedd",
     "date_iso": "2026-12-23T18:00:03.981011",
     "date_pt": "23 de dezembro de 2026",
@@ -706,17 +718,5 @@
     "text_en": "Designed with German studio jehs+laub, the three nesting tables pair a sculptural dual-cone base with concealed engineering",
     "img": "https://images.pexels.com/photos/36353282/pexels-photo-36353282.png?auto=compress&cs=tinysrgb&h=650&w=940",
     "source": "https://design-milk.com/davis-furniture-and-jehslaub-introduce-the-sculptural-laken-nesting-tables/"
-  },
-  {
-    "id": "2c338b10af",
-    "date_iso": "2026-11-24T09:00:02.033842",
-    "date_pt": "24 de novembro de 2026",
-    "date_en": "November 24, 2026",
-    "title_pt": "Private House in Kaklebi / Werkraum Design Architecture",
-    "title_en": "Private House in Kaklebi / Werkraum Design Architecture",
-    "text_pt": "The private house in Kaklebi, near Tbilisi , is composed of a series of timber-clad volumes rather than a single block, arranged to follow the slope of a wooded site and to preserve its existing mature trees.",
-    "text_en": "The private house in Kaklebi, near Tbilisi , is composed of a series of timber-clad volumes rather than a single block, arranged to follow the slope of a wooded site and to preserve its existing mature trees.",
-    "img": "https://images.pexels.com/photos/5825574/pexels-photo-5825574.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "source": "https://www.archdaily.com/1188266/private-house-in-kaklebi"
   }
 ]
