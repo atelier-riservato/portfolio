@@ -1,5 +1,17 @@
 [
   {
+    "id": "b56971bf5e",
+    "date_iso": "2026-12-25T18:00:02.962921",
+    "date_pt": "25 de dezembro de 2026",
+    "date_en": "December 25, 2026",
+    "title_pt": "Friday Five With Sofia Xanthakou: Rethinking the Gossip Chair",
+    "title_en": "Friday Five With Sofia Xanthakou: Rethinking the Gossip Chair",
+    "text_pt": "The Local Local founder gives a traditional Greek telephone seat a contemporary identity for Sirigos",
+    "text_en": "The Local Local founder gives a traditional Greek telephone seat a contemporary identity for Sirigos",
+    "img": "https://images.pexels.com/photos/12441654/pexels-photo-12441654.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "source": "https://design-milk.com/friday-five-sofia-xanthakou-parrot-chair/"
+  },
+  {
     "id": "9cf92b6f90",
     "date_iso": "2026-12-25T09:00:02.669394",
     "date_pt": "25 de dezembro de 2026",
@@ -706,17 +718,5 @@
     "text_en": "Clever, colorful, and thoughtfully designed finds that make a big impression on a limited budget",
     "img": "https://images.pexels.com/photos/10568025/pexels-photo-10568025.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     "source": "https://design-milk.com/best-gifts-under-50/"
-  },
-  {
-    "id": "2c3f366824",
-    "date_iso": "2026-11-25T18:00:03.076253",
-    "date_pt": "25 de novembro de 2026",
-    "date_en": "November 25, 2026",
-    "title_pt": "David Rockwell Takes Us Inside the Design of Skywalker Grill",
-    "title_en": "David Rockwell Takes Us Inside the Design of Skywalker Grill",
-    "text_pt": "In the latest episode of 'Once Upon a Project,' AJ Paron speaks with Rockwell about how he created a warm, intimate restaurant inside a futuristic museum",
-    "text_en": "In the latest episode of 'Once Upon a Project,' AJ Paron speaks with Rockwell about how he created a warm, intimate restaurant inside a futuristic museum",
-    "img": "https://images.pexels.com/photos/31735042/pexels-photo-31735042.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "source": "https://design-milk.com/david-rockwell-skywalker-grill/"
   }
 ]
