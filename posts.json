@@ -1,5 +1,17 @@
 [
   {
+    "id": "9cf92b6f90",
+    "date_iso": "2026-12-25T09:00:02.669394",
+    "date_pt": "25 de dezembro de 2026",
+    "date_en": "December 25, 2026",
+    "title_pt": "\"Artisans of the Reiwa Era\" Documentary Showcases Traditional Japanese Wood Construction and Craftsmanship",
+    "title_en": "\"Artisans of the Reiwa Era\" Documentary Showcases Traditional Japanese Wood Construction and Craftsmanship",
+    "text_pt": "Rinshunkaku is a notable example of early Edo-period residential architecture. Originally built in the Wakayama Prefecture by the Kishu Tokugawa family, the villa was relocated to Sankeien, a traditional Japanese garden in the city of Yokohama , during the Taisho era (1912-1926).",
+    "text_en": "Rinshunkaku is a notable example of early Edo-period residential architecture. Originally built in the Wakayama Prefecture by the Kishu Tokugawa family, the villa was relocated to Sankeien, a traditional Japanese garden in the city of Yokohama , during the Taisho era (1912-1926).",
+    "img": "https://images.pexels.com/photos/12277631/pexels-photo-12277631.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "source": "https://www.archdaily.com/1032340/artisans-of-the-reiwa-era-documentary-showcases-traditional-japanese-wood-construction-and-craftsmanship"
+  },
+  {
     "id": "6175c00d84",
     "date_iso": "2026-12-24T18:00:03.579035",
     "date_pt": "24 de dezembro de 2026",
@@ -706,17 +718,5 @@
     "text_en": "In the latest episode of 'Once Upon a Project,' AJ Paron speaks with Rockwell about how he created a warm, intimate restaurant inside a futuristic museum",
     "img": "https://images.pexels.com/photos/31735042/pexels-photo-31735042.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     "source": "https://design-milk.com/david-rockwell-skywalker-grill/"
-  },
-  {
-    "id": "2468371159",
-    "date_iso": "2026-11-25T09:00:01.869903",
-    "date_pt": "25 de novembro de 2026",
-    "date_en": "November 25, 2026",
-    "title_pt": "The Volvo EX60 Draws on Forest Walks and Nordic Seas",
-    "title_en": "The Volvo EX60 Draws on Forest Walks and Nordic Seas",
-    "text_pt": "Volvo Cars’ Sara Erichsen Susnjar explains how the Scandinavian landscape informed the colors, materials, patterns, and lighting of the all-electric SUV",
-    "text_en": "Volvo Cars’ Sara Erichsen Susnjar explains how the Scandinavian landscape informed the colors, materials, patterns, and lighting of the all-electric SUV",
-    "img": "https://images.pexels.com/photos/14613821/pexels-photo-14613821.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "source": "https://design-milk.com/volvo-ex60-interior-design/"
   }
 ]
