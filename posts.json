@@ -1,5 +1,17 @@
 [
   {
+    "id": "39e68be8f2",
+    "date_iso": "2026-12-26T09:00:02.072350",
+    "date_pt": "26 de dezembro de 2026",
+    "date_en": "December 26, 2026",
+    "title_pt": "ZuF Building / ALVMTR + Beltrán Miceli Arquitectos",
+    "title_en": "ZuF Building / ALVMTR + Beltrán Miceli Arquitectos",
+    "text_pt": "The residential complex is organized into two blocks that contain a total of 19 housing units, articulated around a close relationship between architecture, landscape, and the care of shared spaces.",
+    "text_en": "The residential complex is organized into two blocks that contain a total of 19 housing units, articulated around a close relationship between architecture, landscape, and the care of shared spaces.",
+    "img": "https://images.pexels.com/photos/33257665/pexels-photo-33257665.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "source": "https://www.archdaily.com/1190887/zuf-building-alvmtr-plus-beltran-miceli-arquitectos"
+  },
+  {
     "id": "b56971bf5e",
     "date_iso": "2026-12-25T18:00:02.962921",
     "date_pt": "25 de dezembro de 2026",
@@ -706,17 +718,5 @@
     "text_en": "The Royal Designers for Industry 2026 include Bridget Baines, Durrell Bishop, Harris Elliott, Laura Carlin, Tahra Zafar and Honorary Royal Designer Eelco Hooftman",
     "img": "https://images.pexels.com/photos/14779072/pexels-photo-14779072.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     "source": "https://www.wallpaper.com/design-interiors/design-events/royal-designers-for-industry-2026"
-  },
-  {
-    "id": "821f62fd83",
-    "date_iso": "2026-11-26T09:00:02.076071",
-    "date_pt": "26 de novembro de 2026",
-    "date_en": "November 26, 2026",
-    "title_pt": "The Best Gifts Under $50 for Design Enthusiasts",
-    "title_en": "The Best Gifts Under $50 for Design Enthusiasts",
-    "text_pt": "Clever, colorful, and thoughtfully designed finds that make a big impression on a limited budget",
-    "text_en": "Clever, colorful, and thoughtfully designed finds that make a big impression on a limited budget",
-    "img": "https://images.pexels.com/photos/10568025/pexels-photo-10568025.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "source": "https://design-milk.com/best-gifts-under-50/"
   }
 ]
