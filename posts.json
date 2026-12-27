@@ -1,5 +1,17 @@
 [
   {
+    "id": "aa34c97df4",
+    "date_iso": "2026-12-27T09:00:01.985633",
+    "date_pt": "27 de dezembro de 2026",
+    "date_en": "December 27, 2026",
+    "title_pt": "Marco Zamora’s Living Christmas Tree Grows in a Spiral",
+    "title_en": "Marco Zamora’s Living Christmas Tree Grows in a Spiral",
+    "text_pt": "For his fifth Christmas tree, the Los Angeles designer built a spiral of chicken wire and sheet moss lit by handmade mushrooms",
+    "text_en": "For his fifth Christmas tree, the Los Angeles designer built a spiral of chicken wire and sheet moss lit by handmade mushrooms",
+    "img": "https://images.pexels.com/photos/10903305/pexels-photo-10903305.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "source": "https://design-milk.com/marco-zamora-living-christmas-tree/"
+  },
+  {
     "id": "0757bf4ae6",
     "date_iso": "2026-12-26T18:00:01.961900",
     "date_pt": "26 de dezembro de 2026",
@@ -706,17 +718,5 @@
     "text_en": "COI Studio The post Five into One appeared first on Leibal .",
     "img": "https://images.pexels.com/photos/35786966/pexels-photo-35786966.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     "source": "https://leibal.com/interiors/five-into-one/"
-  },
-  {
-    "id": "362054ad4c",
-    "date_iso": "2026-11-27T09:00:02.430977",
-    "date_pt": "27 de novembro de 2026",
-    "date_en": "November 27, 2026",
-    "title_pt": "Burlwood Is Making a Comeback With a Modern Twist",
-    "title_en": "Burlwood Is Making a Comeback With a Modern Twist",
-    "text_pt": "4 interior designers share their thoughts on burlwood’s enduring appeal, their favorite material pairings, and how to incorporate it into contemporary spaces",
-    "text_en": "4 interior designers share their thoughts on burlwood’s enduring appeal, their favorite material pairings, and how to incorporate it into contemporary spaces",
-    "img": "https://images.pexels.com/photos/12277197/pexels-photo-12277197.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "source": "https://design-milk.com/burlwood-modern-interiors/"
   }
 ]
