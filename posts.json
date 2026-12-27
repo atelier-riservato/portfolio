@@ -1,5 +1,17 @@
 [
   {
+    "id": "2f88c09551",
+    "date_iso": "2026-12-27T18:00:01.894084",
+    "date_pt": "27 de dezembro de 2026",
+    "date_en": "December 27, 2026",
+    "title_pt": "Vibra Caffé + Concept Store / Miguel Amado Arquitectos",
+    "title_en": "Vibra Caffé + Concept Store / Miguel Amado Arquitectos",
+    "text_pt": "The project is located in 8 Marvila, in the former wine cellars of Abel Pereira da Fonseca in Lisbon, an iconic location where the spaces are defined by their historic wine cellars.",
+    "text_en": "The project is located in 8 Marvila, in the former wine cellars of Abel Pereira da Fonseca in Lisbon, an iconic location where the spaces are defined by their historic wine cellars.",
+    "img": "https://images.pexels.com/photos/539403/pexels-photo-539403.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "source": "https://www.archdaily.com/1024235/vibra-caffe-plus-concept-store-miguel-amado-arquitectos"
+  },
+  {
     "id": "aa34c97df4",
     "date_iso": "2026-12-27T09:00:01.985633",
     "date_pt": "27 de dezembro de 2026",
@@ -706,17 +718,5 @@
     "text_en": "A white ribbon that steps down the slopes of Ibiza’s southern coast, this new villa from Fran Silvestre Arquitectos promises immersion in the island’s spectacular landscape",
     "img": "https://images.pexels.com/photos/15273748/pexels-photo-15273748.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     "source": "https://www.wallpaper.com/architecture/residential/fran-silvestre-arquitectos-roca-views-ibiza"
-  },
-  {
-    "id": "defb947375",
-    "date_iso": "2026-11-27T18:00:03.693672",
-    "date_pt": "27 de novembro de 2026",
-    "date_en": "November 27, 2026",
-    "title_pt": "Five into One",
-    "title_en": "Five into One",
-    "text_pt": "COI Studio The post Five into One appeared first on Leibal .",
-    "text_en": "COI Studio The post Five into One appeared first on Leibal .",
-    "img": "https://images.pexels.com/photos/35786966/pexels-photo-35786966.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "source": "https://leibal.com/interiors/five-into-one/"
   }
 ]
