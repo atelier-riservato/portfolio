@@ -1,5 +1,17 @@
 [
   {
+    "id": "4100f13c02",
+    "date_iso": "2026-12-28T09:00:01.385293",
+    "date_pt": "28 de dezembro de 2026",
+    "date_en": "December 28, 2026",
+    "title_pt": "3.DRITTEL / STEINBAUER architektur+design",
+    "title_en": "3.DRITTEL / STEINBAUER architektur+design",
+    "text_pt": "On a plot of just 400 m², 3.DRITTEL explores how compact urban housing can reconcile affordability, architectural quality, and individual privacy through three townhouses.",
+    "text_en": "On a plot of just 400 m², 3.DRITTEL explores how compact urban housing can reconcile affordability, architectural quality, and individual privacy through three townhouses.",
+    "img": "https://images.pexels.com/photos/15273748/pexels-photo-15273748.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "source": "https://www.archdaily.com/1189124/rittel-steinbauer-architektur-plus-design"
+  },
+  {
     "id": "2f88c09551",
     "date_iso": "2026-12-27T18:00:01.894084",
     "date_pt": "27 de dezembro de 2026",
@@ -706,17 +718,5 @@
     "text_en": "Kevin Yiu of Minus Workshop pairs mid-century modern influences with warm wood, metallic finishes, and clever spatial solutions at Mius",
     "img": "https://images.pexels.com/photos/36241380/pexels-photo-36241380.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     "source": "https://design-milk.com/mius-hong-kong-cocktail-bar/"
-  },
-  {
-    "id": "e9c9531b37",
-    "date_iso": "2026-11-28T09:00:02.664690",
-    "date_pt": "28 de novembro de 2026",
-    "date_en": "November 28, 2026",
-    "title_pt": "Fran Silvestre Arquitectos has completed the first house at The Roca Views in Ibiza",
-    "title_en": "Fran Silvestre Arquitectos has completed the first house at The Roca Views in Ibiza",
-    "text_pt": "A white ribbon that steps down the slopes of Ibiza’s southern coast, this new villa from Fran Silvestre Arquitectos promises immersion in the island’s spectacular landscape",
-    "text_en": "A white ribbon that steps down the slopes of Ibiza’s southern coast, this new villa from Fran Silvestre Arquitectos promises immersion in the island’s spectacular landscape",
-    "img": "https://images.pexels.com/photos/15273748/pexels-photo-15273748.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "source": "https://www.wallpaper.com/architecture/residential/fran-silvestre-arquitectos-roca-views-ibiza"
   }
 ]
