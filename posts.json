@@ -1,5 +1,17 @@
 [
   {
+    "id": "47ab8496c5",
+    "date_iso": "2026-12-28T18:00:03.563220",
+    "date_pt": "28 de dezembro de 2026",
+    "date_en": "December 28, 2026",
+    "title_pt": "Stalk Tree-hugger Bar / RAD+ar (Research Artistic Design + architecture)",
+    "title_en": "Stalk Tree-hugger Bar / RAD+ar (Research Artistic Design + architecture)",
+    "text_pt": "Stalk, the Tree Hugger is a project comprising five 30-meter-tall existing trees in the heart of Jakarta's busiest business district, being wrapped and clothed into a canvas of light and shadows that host multiple functions of commercial activities.",
+    "text_en": "Stalk, the Tree Hugger is a project comprising five 30-meter-tall existing trees in the heart of Jakarta's busiest business district, being wrapped and clothed into a canvas of light and shadows that host multiple functions of commercial activities.",
+    "img": "https://images.pexels.com/photos/7518747/pexels-photo-7518747.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "source": "https://www.archdaily.com/1009052/stalk-tree-hugger-bar-rad-plus-ar-research-artistic-design-plus-architecture"
+  },
+  {
     "id": "4100f13c02",
     "date_iso": "2026-12-28T09:00:01.385293",
     "date_pt": "28 de dezembro de 2026",
@@ -706,17 +718,5 @@
     "text_en": "Christopher Dresser was not ‘one style fits all’: a pioneering modernist, a Victorian ornamentalist and the country's first industrial designer. Find out more in our profile",
     "img": "https://images.pexels.com/photos/212937/pexels-photo-212937.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     "source": "https://www.wallpaper.com/design-interiors/christopher-dresser-guide"
-  },
-  {
-    "id": "be44467219",
-    "date_iso": "2026-11-28T18:00:02.182329",
-    "date_pt": "28 de novembro de 2026",
-    "date_en": "November 28, 2026",
-    "title_pt": "A Former Appliance Store Becomes a Hong Kong Cocktail Bar",
-    "title_en": "A Former Appliance Store Becomes a Hong Kong Cocktail Bar",
-    "text_pt": "Kevin Yiu of Minus Workshop pairs mid-century modern influences with warm wood, metallic finishes, and clever spatial solutions at Mius",
-    "text_en": "Kevin Yiu of Minus Workshop pairs mid-century modern influences with warm wood, metallic finishes, and clever spatial solutions at Mius",
-    "img": "https://images.pexels.com/photos/36241380/pexels-photo-36241380.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "source": "https://design-milk.com/mius-hong-kong-cocktail-bar/"
   }
 ]
