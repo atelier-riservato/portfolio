@@ -1,5 +1,17 @@
 [
   {
+    "id": "2b223935da",
+    "date_iso": "2026-12-29T09:00:02.097985",
+    "date_pt": "29 de dezembro de 2026",
+    "date_en": "December 29, 2026",
+    "title_pt": "House in Oshima / Tato Architects",
+    "title_en": "House in Oshima / Tato Architects",
+    "text_pt": "On an island in Japan's Seto Inland Sea, a timber house for a family of five steps gently upward around a courtyard.",
+    "text_en": "On an island in Japan's Seto Inland Sea, a timber house for a family of five steps gently upward around a courtyard.",
+    "img": "https://images.pexels.com/photos/33935830/pexels-photo-33935830.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "source": "https://www.archdaily.com/1190706/house-in-oshima-tato-architects"
+  },
+  {
     "id": "47ab8496c5",
     "date_iso": "2026-12-28T18:00:03.563220",
     "date_pt": "28 de dezembro de 2026",
@@ -706,17 +718,5 @@
     "text_en": "Atelier ST transforms a narrow retail space on Berlin's Kurfürstendamm into a sculptural environment where architecture, craftsmanship, and the ritual of shaving come together.",
     "img": "https://images.pexels.com/photos/18074245/pexels-photo-18074245.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     "source": "https://www.archdaily.com/1188649/muhle-flagship-store-atelier-st"
-  },
-  {
-    "id": "e14b0bbfd4",
-    "date_iso": "2026-11-29T09:00:01.979107",
-    "date_pt": "29 de novembro de 2026",
-    "date_en": "November 29, 2026",
-    "title_pt": "Discover Christopher Dresser, Britain's first industrial designer",
-    "title_en": "Discover Christopher Dresser, Britain's first industrial designer",
-    "text_pt": "Christopher Dresser was not ‘one style fits all’: a pioneering modernist, a Victorian ornamentalist and the country's first industrial designer. Find out more in our profile",
-    "text_en": "Christopher Dresser was not ‘one style fits all’: a pioneering modernist, a Victorian ornamentalist and the country's first industrial designer. Find out more in our profile",
-    "img": "https://images.pexels.com/photos/212937/pexels-photo-212937.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "source": "https://www.wallpaper.com/design-interiors/christopher-dresser-guide"
   }
 ]
