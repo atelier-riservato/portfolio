@@ -1,5 +1,17 @@
 [
   {
+    "id": "0fc4f37bb4",
+    "date_iso": "2026-12-29T18:00:02.780453",
+    "date_pt": "29 de dezembro de 2026",
+    "date_en": "December 29, 2026",
+    "title_pt": "Four design-led destinations to book in 2027 – before everyone else does",
+    "title_en": "Four design-led destinations to book in 2027 – before everyone else does",
+    "text_pt": "From Tangier’s burgeoning creative scene to the wilds of northern Scotland, these are the places piquing our interest for the year ahead",
+    "text_en": "From Tangier’s burgeoning creative scene to the wilds of northern Scotland, these are the places piquing our interest for the year ahead",
+    "img": "https://images.pexels.com/photos/33257665/pexels-photo-33257665.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "source": "https://www.wallpaper.com/travel/travel-destinations-2027"
+  },
+  {
     "id": "2b223935da",
     "date_iso": "2026-12-29T09:00:02.097985",
     "date_pt": "29 de dezembro de 2026",
@@ -706,17 +718,5 @@
     "text_en": "Thoughtful, beautifully designed finds for people who know how to bring everyone together",
     "img": "https://images.pexels.com/photos/12441654/pexels-photo-12441654.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     "source": "https://design-milk.com/best-gifts-for-hosts/"
-  },
-  {
-    "id": "39bc0e0ef2",
-    "date_iso": "2026-11-29T18:00:02.878398",
-    "date_pt": "29 de novembro de 2026",
-    "date_en": "November 29, 2026",
-    "title_pt": "Mühle Flagship Store / Atelier ST",
-    "title_en": "Mühle Flagship Store / Atelier ST",
-    "text_pt": "Atelier ST transforms a narrow retail space on Berlin's Kurfürstendamm into a sculptural environment where architecture, craftsmanship, and the ritual of shaving come together.",
-    "text_en": "Atelier ST transforms a narrow retail space on Berlin's Kurfürstendamm into a sculptural environment where architecture, craftsmanship, and the ritual of shaving come together.",
-    "img": "https://images.pexels.com/photos/18074245/pexels-photo-18074245.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "source": "https://www.archdaily.com/1188649/muhle-flagship-store-atelier-st"
   }
 ]
