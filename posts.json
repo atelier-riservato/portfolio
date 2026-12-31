@@ -1,5 +1,17 @@
 [
   {
+    "id": "436279bb48",
+    "date_iso": "2026-12-31T09:00:02.041101",
+    "date_pt": "31 de dezembro de 2026",
+    "date_en": "December 31, 2026",
+    "title_pt": "Revisiting 2026: 27 Historic Projects and Defining Stories in Architecture",
+    "title_en": "Revisiting 2026: 27 Historic Projects and Defining Stories in Architecture",
+    "text_pt": "Exploring a building's history offers insight into the society that produced it. The stories surrounding its existence shed light on the circumstances of its conception and the changes it has undergone over time, revealing political tensions and cultural transformations that exte...",
+    "text_en": "Exploring a building's history offers insight into the society that produced it. The stories surrounding its existence shed light on the circumstances of its conception and the changes it has undergone over time, revealing political tensions and cultural transformations that exte...",
+    "img": "https://images.pexels.com/photos/705194/pexels-photo-705194.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "source": "https://www.archdaily.com/1190895/revisiting-2026-27-historic-projects-and-defining-stories-in-architecture"
+  },
+  {
     "id": "aec412fcaa",
     "date_iso": "2026-12-30T18:00:03.766933",
     "date_pt": "30 de dezembro de 2026",
@@ -706,17 +718,5 @@
     "text_en": "Located on Pra&ccedil;a Vilaboim, in the Higien&oacute;polis neighborhood of S&atilde;o Paulo, Sushi Papaia has been operating in the area for 30 years and needed to expand its facilities to accommodate events, gatherings, and celebrations.",
     "img": "https://images.pexels.com/photos/31735042/pexels-photo-31735042.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     "source": "https://www.archdaily.com/1189447/casa-papaia-restaurant-ana-sawaia-arquitetura"
-  },
-  {
-    "id": "1eb9fc2760",
-    "date_iso": "2026-12-01T09:00:02.078078",
-    "date_pt": "1 de dezembro de 2026",
-    "date_en": "December 1, 2026",
-    "title_pt": "The Best Gifts for People Who Love Good Design",
-    "title_en": "The Best Gifts for People Who Love Good Design",
-    "text_pt": "Thoughtfully designed objects, unexpected details, and everyday essentials that prove good design makes a difference",
-    "text_en": "Thoughtfully designed objects, unexpected details, and everyday essentials that prove good design makes a difference",
-    "img": "https://images.pexels.com/photos/27604148/pexels-photo-27604148.png?auto=compress&cs=tinysrgb&h=650&w=940",
-    "source": "https://design-milk.com/best-gifts-for-design-lovers/"
   }
 ]
