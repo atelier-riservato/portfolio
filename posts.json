@@ -1,5 +1,17 @@
 [
   {
+    "id": "86b6c8d8e9",
+    "date_iso": "2026-12-31T18:00:03.362667",
+    "date_pt": "31 de dezembro de 2026",
+    "date_en": "December 31, 2026",
+    "title_pt": "House Eira do Cruzeiro / NOVA",
+    "title_en": "House Eira do Cruzeiro / NOVA",
+    "text_pt": "Located in the agricultural setting of Burgães , the former Eira da Quinta do Cruzeiro is converted into a house through an intervention that preserves its rural character and strengthens its connection to the landscape .",
+    "text_en": "Located in the agricultural setting of Burgães , the former Eira da Quinta do Cruzeiro is converted into a house through an intervention that preserves its rural character and strengthens its connection to the landscape .",
+    "img": "https://images.pexels.com/photos/39517222/pexels-photo-39517222.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "source": "https://www.archdaily.com/1036803/eira-do-cruzeiro-nova"
+  },
+  {
     "id": "436279bb48",
     "date_iso": "2026-12-31T09:00:02.041101",
     "date_pt": "31 de dezembro de 2026",
@@ -706,17 +718,5 @@
     "text_en": "Artist David BenDavid brings an imagined civilization to life through monumental architecture and creative exchange",
     "img": "https://images.pexels.com/photos/41394109/pexels-photo-41394109.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     "source": "https://design-milk.com/sprayground-pulse-design-miami/"
-  },
-  {
-    "id": "b03be6dba2",
-    "date_iso": "2026-12-01T18:00:03.269177",
-    "date_pt": "1 de dezembro de 2026",
-    "date_en": "December 1, 2026",
-    "title_pt": "Casa Papaia Restaurant / Ana Sawaia Arquitetura",
-    "title_en": "Casa Papaia Restaurant / Ana Sawaia Arquitetura",
-    "text_pt": "Located on Pra&ccedil;a Vilaboim, in the Higien&oacute;polis neighborhood of S&atilde;o Paulo, Sushi Papaia has been operating in the area for 30 years and needed to expand its facilities to accommodate events, gatherings, and celebrations.",
-    "text_en": "Located on Pra&ccedil;a Vilaboim, in the Higien&oacute;polis neighborhood of S&atilde;o Paulo, Sushi Papaia has been operating in the area for 30 years and needed to expand its facilities to accommodate events, gatherings, and celebrations.",
-    "img": "https://images.pexels.com/photos/31735042/pexels-photo-31735042.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "source": "https://www.archdaily.com/1189447/casa-papaia-restaurant-ana-sawaia-arquitetura"
   }
 ]
