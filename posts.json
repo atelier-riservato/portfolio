@@ -1,5 +1,17 @@
 [
   {
+    "id": "84fdc33351",
+    "date_iso": "2027-01-01T09:00:02.099948",
+    "date_pt": "1 de janeiro de 2027",
+    "date_en": "January 1, 2027",
+    "title_pt": "Private House in Kaklebi",
+    "title_en": "Private House in Kaklebi",
+    "text_pt": "Werkraum Design Architecture The post Private House in Kaklebi appeared first on Leibal .",
+    "text_en": "Werkraum Design Architecture The post Private House in Kaklebi appeared first on Leibal .",
+    "img": "https://images.pexels.com/photos/27745114/pexels-photo-27745114.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "source": "https://leibal.com/interiors/private-house-in-kaklebi/"
+  },
+  {
     "id": "86b6c8d8e9",
     "date_iso": "2026-12-31T18:00:03.362667",
     "date_pt": "31 de dezembro de 2026",
@@ -706,17 +718,5 @@
     "text_en": "StudioAC The post Bellwoods Residence appeared first on Leibal .",
     "img": "https://images.pexels.com/photos/36631701/pexels-photo-36631701.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     "source": "https://leibal.com/interiors/bellwoods-residence/"
-  },
-  {
-    "id": "350fc52b63",
-    "date_iso": "2026-12-02T09:00:01.826916",
-    "date_pt": "2 de dezembro de 2026",
-    "date_en": "December 2, 2026",
-    "title_pt": "‘Sprayground Pulse’ Imagines a World Beyond Time at Design Miami",
-    "title_en": "‘Sprayground Pulse’ Imagines a World Beyond Time at Design Miami",
-    "text_pt": "Artist David BenDavid brings an imagined civilization to life through monumental architecture and creative exchange",
-    "text_en": "Artist David BenDavid brings an imagined civilization to life through monumental architecture and creative exchange",
-    "img": "https://images.pexels.com/photos/41394109/pexels-photo-41394109.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "source": "https://design-milk.com/sprayground-pulse-design-miami/"
   }
 ]
