@@ -1,5 +1,17 @@
 [
   {
+    "id": "089333e290",
+    "date_iso": "2027-01-01T18:00:03.162732",
+    "date_pt": "1 de janeiro de 2027",
+    "date_en": "January 1, 2027",
+    "title_pt": "Friday Five With David Rosenwasser: The Hidden Furniture of SOM",
+    "title_en": "Friday Five With David Rosenwasser: The Hidden Furniture of SOM",
+    "text_pt": "Rarify co-founder David Rosenwasser shares how archival photography and modular design inspired the SOM furniture exhibition",
+    "text_en": "Rarify co-founder David Rosenwasser shares how archival photography and modular design inspired the SOM furniture exhibition",
+    "img": "https://images.pexels.com/photos/3385354/pexels-photo-3385354.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "source": "https://design-milk.com/friday-five-som-furniture-exhibition/"
+  },
+  {
     "id": "84fdc33351",
     "date_iso": "2027-01-01T09:00:02.099948",
     "date_pt": "1 de janeiro de 2027",
@@ -706,17 +718,5 @@
     "text_en": "These design finds offer plenty of ways to incorporate Pantone’s 2027 Color of the Year",
     "img": "https://images.pexels.com/photos/31735042/pexels-photo-31735042.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     "source": "https://design-milk.com/aqua-splash-products/"
-  },
-  {
-    "id": "21b0ac293a",
-    "date_iso": "2026-12-02T18:00:03.480327",
-    "date_pt": "2 de dezembro de 2026",
-    "date_en": "December 2, 2026",
-    "title_pt": "Bellwoods Residence",
-    "title_en": "Bellwoods Residence",
-    "text_pt": "StudioAC The post Bellwoods Residence appeared first on Leibal .",
-    "text_en": "StudioAC The post Bellwoods Residence appeared first on Leibal .",
-    "img": "https://images.pexels.com/photos/36631701/pexels-photo-36631701.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "source": "https://leibal.com/interiors/bellwoods-residence/"
   }
 ]
