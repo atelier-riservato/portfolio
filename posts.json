@@ -1,5 +1,17 @@
 [
   {
+    "id": "e9dc292d86",
+    "date_iso": "2027-01-02T09:00:02.271469",
+    "date_pt": "2 de janeiro de 2027",
+    "date_en": "January 2, 2027",
+    "title_pt": "These are the 12 emerging designers we are excited to follow into 2027",
+    "title_en": "These are the 12 emerging designers we are excited to follow into 2027",
+    "text_pt": "Meet the global practices setting the benchmark for a new generation of creatives and makers",
+    "text_en": "Meet the global practices setting the benchmark for a new generation of creatives and makers",
+    "img": "https://images.pexels.com/photos/36353282/pexels-photo-36353282.png?auto=compress&cs=tinysrgb&h=650&w=940",
+    "source": "https://www.wallpaper.com/design-interiors/emerging-designers-2027"
+  },
+  {
     "id": "089333e290",
     "date_iso": "2027-01-01T18:00:03.162732",
     "date_pt": "1 de janeiro de 2027",
@@ -706,17 +718,5 @@
     "text_en": "Monza’s Themon listening bar by Twofld Architects is defined by vibrant, Konstantin Grcic-designed wood cladding that echoes the energy of music",
     "img": "https://images.pexels.com/photos/5563473/pexels-photo-5563473.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     "source": "https://www.wallpaper.com/travel/bars/themon-listening-bar-monza-italy"
-  },
-  {
-    "id": "6ab5cd38e8",
-    "date_iso": "2026-12-03T09:00:01.772759",
-    "date_pt": "3 de dezembro de 2026",
-    "date_en": "December 3, 2026",
-    "title_pt": "Our Favorite Finds Inspired by Pantone’s Aqua Splash",
-    "title_en": "Our Favorite Finds Inspired by Pantone’s Aqua Splash",
-    "text_pt": "These design finds offer plenty of ways to incorporate Pantone’s 2027 Color of the Year",
-    "text_en": "These design finds offer plenty of ways to incorporate Pantone’s 2027 Color of the Year",
-    "img": "https://images.pexels.com/photos/31735042/pexels-photo-31735042.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "source": "https://design-milk.com/aqua-splash-products/"
   }
 ]
